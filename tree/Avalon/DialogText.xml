@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+<id>7900</id>
+<defaultcontrol>3</defaultcontrol>
+<allowoverlay>no</allowoverlay>
+<controls>
+
+	<control>
+		<type>image</type>
+		<id>0</id>
+		<posX>575</posX>
+		<posY>495</posY>
+		<width>768</width>
+		<height>549</height>
+		<texture>dialog_background.png</texture>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="0">WindowClose</animation>
+		<animation effect="slide" start="0,150" end="0,0" tween="quadratic" easing="in" time="200" delay="0">WindowOpen</animation>
+	</control>
+
+	<control>
+		<description>Heading text label</description>
+		<type>label</type>
+		<id>1</id>
+		<posX>678</posX>
+		<posY>598</posY>
+		<width>560</width>
+		<label>181</label>
+		<font>AvalonLight20</font>
+		<textcolor>ffffff</textcolor>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="slide" start="0,150" end="0,0" tween="quadratic" easing="in" time="200" delay="0">WindowOpen</animation>
+		<animation effect="fade" time="0">WindowClose</animation>
+	</control>
+
+	<control>
+		<description>textarea</description>
+		<type>textbox</type>
+		<id>3</id>
+		<posX>251</posX>
+		<posY>180</posY>
+		<width>800</width>
+		<height>475</height>
+		<onleft>2</onleft>
+		<onright>2</onright>
+		<onup>2</onup>
+		<ondown>2</ondown>
+		<spinPosX>970</spinPosX>
+		<spinPosY>600</spinPosY>
+		<spinColor>FFB2D4F5</spinColor>
+		<spinWidth>39</spinWidth>
+		<spinHeight>27</spinHeight>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+</controls>
+</window>

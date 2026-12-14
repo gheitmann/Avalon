@@ -1,0 +1,257 @@
+<?xml version="1.0" encoding="utf-8"?>
+<window>
+	<id>84623</id>
+	<defaultcontrol>912</defaultcontrol>
+	<allowoverlay>control.isvisible(1337)</allowoverlay>
+	<define>#header.label:#SubCentral.Header.Label</define>
+	<controls>
+
+		<control>
+			<id>101</id>
+			<description>Visible when in the main view mode.</description>
+			<type>label</type>
+			<posX>-50</posX>
+			<posY>-50</posY>
+			<width>1</width>
+		</control>
+	
+		<control>
+			<id>102</id>
+			<description>Visible when in the file view mode.</description>
+			<type>label</type>
+			<posX>-50</posX>
+			<posY>-50</posY>
+			<width>1</width>
+		</control>
+	
+		<control>
+			<id>103</id>
+			<description>Visible when in the manual search mode.</description>
+			<type>label</type>
+			<posX>-50</posX>
+			<posY>-50</posY>
+			<width>1</width>
+		</control>
+		
+		<control>
+			<description>BG</description>
+			<type>image</type>
+			<id>1</id>
+			<width>1920</width>
+			<height>1080</height>
+		</control>
+	
+        <control>
+          <description>backdrop</description>
+          <type>image</type>
+          <id>0</id>
+          <posX>0</posX>
+          <posY>0</posY>
+          <width>1920</width>
+          <height>1080</height>
+          <texture>#SubCentral.Search.Media.FanArt</texture>
+        </control>
+		
+ 		<control>
+			<description>viewport list</description>
+			<type>image</type>
+			<id>0</id>
+    		<posX>202</posX>
+    		<posY>179</posY>
+    		<width>1518</width>
+    		<height>872</height>
+    		<texture>myfilms_details_bg.png</texture>
+        	<animation effect="fade" time="250">WindowOpen</animation>
+        	<animation effect="fade" time="0">WindowClose</animation>
+		</control>
+
+		<import>SubCentral.Main.xml</import>
+		<import>SubCentral.Search.xml</import>
+		<import>SubCentral.ModifySearch.xml</import>
+		<import>common.time.xml</import>	
+ 
+	<control>
+		<type>label</type>
+		<description>Header label</description>
+		<id>1</id>
+		<posX>185</posX>
+		<posY>38</posY>
+		<width>500</width>
+		<label>#header.label</label>
+		<textcolor>6aa5cb</textcolor>
+		<font>font22</font>
+	</control>
+	
+    <control>
+    	<type>label</type>
+    	<id>1</id>
+    	<posX>298</posX>
+    	<posY>272</posY>
+    	<width>500</width>
+    	<label>SubCentral</label>
+    	<textcolor>ffffff</textcolor>
+    	<font>fontB20</font>
+        <animation effect="fade" time="250">WindowOpen</animation>
+        <animation effect="fade" time="0">WindowClose</animation>
+    </control>
+
+	<control>
+		<animation effect="slide" start="-60,0" end="0,0" tween="quadratic" easing="in" time="250" delay="400">WindowOpen</animation>
+		<animation effect="slide" start="0,0" end="-60,0" tween="quadratic" easing="in" time="250" delay="100">WindowClose</animation>
+		<id>1</id>
+		<type>image</type>
+		<posX>0</posX>
+		<posY>440</posY>
+		<width>64</width>
+		<height>199</height>
+		<texture>hiddenmenu_tab.png</texture>
+		<visible>Control.HasFocus(912) + !string.contains(#Avalon.HiddenMenu, false)</visible>		
+	</control>
+	
+	<control>
+		<type>actiongroup</type>
+		<description>action menu</description>
+		<defaultcontrol>3</defaultcontrol>
+		<onexit>50</onexit>
+		<dimColor>00ffffff</dimColor>
+		<buttonX>0</buttonX>
+		<buttonY>0</buttonY>
+		<buttonwidth>521</buttonwidth>
+		<buttonheight>1080</buttonheight>
+		
+		<control>
+			<type>image</type>
+			<id>0</id>
+			<width>1920</width>
+			<height>1080</height>
+			<texture>semi_trans_back_hidden_menu.png</texture>
+			<animation effect="fade" time="450">visible</animation>
+			<animation effect="fade" time="400">hidden</animation>
+		</control>
+	
+		<control>
+			<type>image</type>
+			<id>0</id>
+			<posY>15</posY>
+			<posX>0</posX>
+			<width>631</width>
+			<height>1044</height>
+			<texture>menu_bg.png</texture>
+    		<animation effect="fade" time="0">WindowClose</animation>
+    		<animation effect="slide" start="-150,0" time="100">visible</animation>
+    		<animation effect="fade" time="50">visible</animation>
+    		<animation effect="fade" time="0">hidden</animation>
+		</control>
+		<control>
+			<description>Menu label</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>128</posX>
+			<posY>114</posY>
+			<label>924</label>
+			<font>fontB12</font>
+			<textcolor>ffffff</textcolor>
+    		<animation effect="fade" time="0">WindowClose</animation>
+    		<animation effect="slide" start="-150,0" time="100">visible</animation>
+    		<animation effect="fade" time="50">visible</animation>
+    		<animation effect="fade" time="0">hidden</animation>
+        </control>
+          <control>
+            <type>group</type>
+            <description>group element</description>
+    		<animation effect="fade" time="0">WindowClose</animation>
+    		<animation effect="slide" start="-150,0" time="100">visible</animation>
+    		<animation effect="fade" time="50">visible</animation>
+    		<animation effect="fade" time="0">hidden</animation>
+            <posX>69</posX>
+            <posY>155</posY>
+            <layout>StackLayout(0, Vertical, true)</layout>	
+					<control>
+						<description>Cancel Button</description>
+						<type>button</type>
+						<id>202</id>
+						<label>Cancel</label>
+        				<textureFocus>hiddenmenu_item_selected.png</textureFocus>
+        				<textureNoFocus>-</textureNoFocus>
+        				<width>497</width>
+        				<height>64</height>
+        				<textXOff>58</textXOff>
+        				<textYOff>14</textYOff>
+						<onup>205</onup>
+						<ondown>203</ondown>
+						<onleft>202</onleft>
+						<onright>912</onright>
+					</control>
+					
+					<control>
+						<description>Languages Button</description>
+						<type>button</type>
+						<id>203</id>
+						<label>Languages</label>
+        				<textureFocus>hiddenmenu_item_selected.png</textureFocus>
+        				<textureNoFocus>-</textureNoFocus>
+        				<width>497</width>
+        				<height>64</height>
+        				<textXOff>58</textXOff>
+        				<textYOff>14</textYOff>
+						<onup>202</onup>
+						<ondown>204</ondown>
+						<onleft>203</onleft>
+						<onright>912</onright>
+					</control>
+					
+					<control>
+						<description>Modify Search Button</description>
+						<type>button</type>
+						<id>204</id>
+						<label>Modify search</label>
+        				<textureFocus>hiddenmenu_item_selected.png</textureFocus>
+        				<textureNoFocus>-</textureNoFocus>
+        				<width>497</width>
+        				<height>64</height>
+        				<textXOff>58</textXOff>
+        				<textYOff>14</textYOff>
+						<onup>203</onup>
+						<ondown>206</ondown>
+						<onleft>204</onleft>
+						<onright>912</onright>
+					</control>
+					
+					<control>
+						<description>Delete Subtitles Button</description>
+						<type>button</type>
+						<id>206</id>
+						<label>Delete subtitles</label>
+        				<textureFocus>hiddenmenu_item_selected.png</textureFocus>
+        				<textureNoFocus>-</textureNoFocus>
+        				<width>497</width>
+        				<height>64</height>
+        				<textXOff>58</textXOff>
+        				<textYOff>14</textYOff>
+						<onup>204</onup>
+						<ondown>205</ondown>
+						<onleft>206</onleft>
+						<onright>912</onright>
+					</control>
+					
+					<control>
+						<description>Sort</description>
+						<type>sortbutton</type>
+						<id>205</id>
+						<label>Sort</label>
+        				<textureFocus>hiddenmenu_item_selected.png</textureFocus>
+        				<textureNoFocus>-</textureNoFocus>
+        				<width>497</width>
+        				<height>64</height>
+        				<textXOff>58</textXOff>
+        				<textYOff>14</textYOff>
+						<onup>206</onup>
+						<ondown>202</ondown>
+						<onleft>205</onleft>
+						<onright>912</onright>
+					</control>
+				</control>	
+            </control>			
+		
+	</controls>
+</window>

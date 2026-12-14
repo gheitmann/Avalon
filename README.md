@@ -1,0 +1,67 @@
+# Avalon for MediaPortal 1.39
+
+Unofficial port of the **Avalon** skin (Team Maya: joostzilla, ncoh, dlarge500)
+to MediaPortal 1.39, x86 and x64. Avalon is a clean 1920x1080 skin with fanart
+home layouts and optional BasicHome menus.
+
+## Status
+
+| Item | Value |
+|---|---|
+| Version | **1.5.3** (port of Avalon 1.5.2.0, 01.01.2015) |
+| Package | `dist/Avalon-1.5.3.0-MP139.mpe1` - 2050 files, 157 MB |
+| Resolution | 1920x1080 (`references.xml`, skin engine 1.4.0.0) - no scaling needed |
+| Verified in | MediaPortal 1.39 x64 and x86 (`Main: Skin is Avalon using theme Skin default`) |
+
+## What the port changes
+
+- **32 undefined font names** referenced by the skin (`font10` 160x, `TitanLight12`
+  31x, `AvalonLight9` 28x, `font14` 28x, plus `font9/16/18/24/32`, `Segoe Light12/14/18/22/40`,
+  `TitanLight16/20/32`, `mediastream*`, `menu`, `dingbats`, `-`) are now defined in
+  `fonts.xml`, `fonts.large.xml` and `fonts.normal.xml` as aliases of the Avalon
+  font families (AvalonType / AvalonType Bold / AvalonType Light, matching heights).
+- `DefaultBasicHome/ES/Avalon.xml` was cp1252 encoded inside a UTF-8 declaration
+  ("Películas") and is now UTF-8.
+- Missing includes: `titan.version.xml` (from Titan 1.39) and the five
+  `Trakt.Common.*` fallback skins (from the Trakt plugin package) were added.
+- **About 70 missing core textures** were mapped to Avalon's own artwork: scroll
+  arrows, DialogFile, dialog buttons, settings panel, list/checkbox textures,
+  progress backgrounds, topbar buttons, `Logos\video\*` names, mouse scrollbar
+  textures and the two dead astronomie.de image URLs in `WorldWeatherAstronomy.xml`.
+- `Emulators2_overlay.png` scaled from 1928x1080 to 1920x1076.
+- **Weather:** the header weather block and the 5-day forecast were bound to
+  `#WorldWeather.*` (old World Weather plugin). The visibility conditions now also
+  require `plugin.isenabled(World Weather)`, so the blocks stay hidden with
+  "World Weather Lite" (which ships with 1.39 and uses different property names)
+  instead of showing raw tokens.
+- **AvalonConfig.dll (1.3.1.0) is not installed.** Its `Init` blocks MediaPortal
+  1.39 in a registry/Documents lookup (it looks for
+  `Documents\Team MediaPortal\MediaPortalDirs.xml`; 1.39 uses "Team Media Portal")
+  and shows a modal message box, leaving the client stuck on the splash screen.
+  Its 86 `#Avalon.*` labels were baked into the XML with the English strings from
+  `Language/Avalon/en.xml`, so they no longer show raw tokens.
+- **The BasicHome menu comes from `AvalonEditor.dll`** (process plugin, AnyCPU) and
+  a default `%Config%\Avalon.xml` (the English DefaultBasicHome from the original
+  package). Without that file BasicHome shows the raw `#topitem*` labels.
+- The bundled plugin copies for InfoService, FanartHandler, LatestMediaHandler,
+  Moving Pictures, TVSeries, OnlineVideos and WorldWeather are not shipped.
+
+## Included binaries (all AnyCPU)
+
+| File | Destination |
+|---|---|
+| `AvalonEditor.dll` | `%Plugins%\process` |
+| `SkinTranslations.dll` | `%Plugins%\process` |
+| `WebBrowser.dll` (+ `Interop.SHDocVw.dll`, `microsoft.mshtml.dll`) | `%Plugins%\process`, `%Base%` |
+| `AvalonType.ttf`, `AvalonTypeBold.ttf`, `AvalonTypeLight.ttf` | `%Fonts%` |
+
+## Verification
+
+| Check | Result |
+|---|---|
+| Static audit against 1.39 | 499 XML, 0 parse errors, 0 fonts unknown, 1.519 images, 0 images > 1920 px, 69 unresolved texture names (60 plugin windows, 9 core leftovers documented in `docs/AVALON-WORKSHEET.md`) |
+| Client x64 | `Main: Skin is Avalon using theme Skin default`, Basic Home with menu, 0 `SKIN: Missing`, 0 `[Error]` |
+| Client x86 | same, 0 `SKIN: Missing` |
+
+Credits: Avalon by Team Maya (joostzilla, ncoh, dlarge500). Port and fixes by
+gheitmann. MediaPortal is a trademark of its respective owners.

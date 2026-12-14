@@ -1,0 +1,774 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>79770</id>
+  <defaultcontrol>2</defaultcontrol>
+  <allowoverlay>yes</allowoverlay>
+  <define>#header.label:8</define>
+  <define>#header.hover:hover_my weather.png</define>
+  <controls>
+  	
+		<!--            :: BACKGROUNDS ::           	 -->
+		
+    <control>
+      <description>background image</description>
+      <type>image</type>
+      <id>1</id>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>background.png</texture>
+    </control>
+	
+		<control>
+			<description>BG</description>
+			<type>image</type>
+			<id>1</id>
+			<width>1920</width>
+			<height>1080</height>
+			<texture>weather\backgrounds\#WorldWeather.TodayIconNumber.jpg</texture>
+	    <shouldCache>true</shouldCache>
+			<animation effect="fade" start="100" end="0" time="600" reversible="false">Hidden</animation>
+			<animation effect="fade" start="30" end="100" time="600" reversible="false">Visible</animation>
+			<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		</control>
+	
+		<control>
+			<description>BG</description>
+			<type>image</type>
+			<id>1</id>
+			<width>1920</width>
+			<height>1080</height>
+			<texture>WorldWeather_overlay.png</texture>
+	    <shouldCache>true</shouldCache>
+			<animation effect="fade" start="100" end="0" time="600" reversible="false">Hidden</animation>
+			<animation effect="fade" start="30" end="100" time="600" reversible="false">Visible</animation>
+			<animation effect="fade" start="0" end="100" time="300" delay="50">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		</control>
+	
+		<control>
+			<description>BG</description>
+			<type>image</type>
+			<id>1</id>
+			<posX>0</posX>
+			<posY>92</posY>
+			<width>1893</width>
+			<height>833</height>
+			<texture>WorldWeather_viewport.png</texture>
+			<shouldCache>true</shouldCache>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+			<animation effect="slide" time="250" start="-1890,0">WindowOpen</animation>
+			<animation effect="slide" time="250" end="-1890,0">WindowClose</animation>
+		</control>
+		
+		<control>
+			<description>background thumbview</description>
+			<type>image</type>
+			<id>2021</id>
+			<posX>0</posX>
+			<posY>92</posY>
+			<width>1893</width>
+			<height>795</height>
+			<texture>viewport_thumbs2.png</texture>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+			<animation effect="slide" time="250" start="-1890,0">WindowOpen</animation>
+			<animation effect="slide" time="250" end="-1890,0">WindowClose</animation>
+		</control>
+
+    <import>common.time.xml</import>
+		
+    <!-- *** Provider Info *** -->  
+	
+		<control>
+			<description>Provider</description>
+			<type>fadelabel</type>
+			<id>0</id>
+			<posX>1832</posX>
+			<posY>1010</posY>
+			<width>1000</width>
+			<align>right</align>
+			<font>AvalonLight12</font>
+			<textcolor>6aa5cb</textcolor>
+			<label>#WorldWeather.TranslationProvider #WorldWeather.Provider (#WorldWeather.TranslationCurrentCondition) + #WorldWeather.ForecastProvider (#WorldWeather.TranslationForecastCondition)</label>
+			<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+			<animation effect="fade" start="0" end="100" time="300" delay="250" reversible="false">visible</animation>
+		</control>
+		
+    <!--control>
+    <description>Provider Logo</description>
+    <type>image</type>
+    <id>0</id>
+    <posX>720</posX>
+    <posY>681</posY>
+    <width>70</width>
+    <height>25</height>
+    <texture>#WorldWeather.ProviderImage</texture>
+    <visible>string.equals(#WorldWeather.View,Condition)+!control.hasfocus(20)</visible>
+  </control-->
+
+	
+  <!--            :: BUTTONS ::           	 -->
+	
+  <control>
+    <type>group</type>
+    <description>group element</description>
+		<posX>130</posX>
+		<posY>148</posY>
+		<layout>StackLayout(7, Vertical, true)</layout>
+		<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		
+		<control Style="SettingsButton">
+			<description>Location</description>
+      <type>button</type>
+      <id>2</id>
+      <label>Location</label>
+      <onup>3</onup>
+      <ondown>3</ondown>
+			<onleft>3</onleft>
+			<onright>3</onright>
+    </control>
+		
+		<control Style="SettingsButton">
+      <description>Refresh</description>
+      <type>button</type>
+      <id>3</id>
+      <label>Refresh</label>
+      <onup>2</onup>
+      <ondown>2</ondown>
+			<onleft>2</onleft>
+			<onright>2</onright>
+    </control>
+		
+  </control>
+	
+	<!--            :: CURRENT WEATHER ::           	 -->
+	
+    <!-- *** Weather Icon *** -->
+	
+    <control>
+		<description>current weather icon</description>
+		<type>image</type>
+		<id>0</id>
+		<posX>678</posX>
+		<posY>160</posY>
+		<height>187</height>
+		<width>187</width>
+		<texture>#WorldWeather.TodayIconImage</texture>
+		<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+	    <animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+	</control>
+		
+    <control>
+		<description>current Moonphase image</description>
+		<type>image</type>
+		<id>0</id>
+		<posX>1560</posX>
+		<posY>405</posY>
+		<height>60</height>
+		<width>60</width>
+		<texture>#WorldWeather.LocationMoonPhaseImage</texture>
+		 <animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+	    <animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+    </control>
+	
+    <control>
+		<type>group</type>
+		<description>group element</description>
+		<layout>StackLayout(0, Vertical, true)</layout>
+		<dimColor>0xffffffff</dimColor>
+		<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+	    <animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		<posX>1058</posX>
+		<posY>192</posY>
+	  
+      <!-- *** Current condition label *** -->
+	  
+      <control>
+        <description>current condition static label</description>
+        <type>label</type>
+        <id>0</id>
+        <label>#WorldWeather.TranslationCondition:</label>
+        <font>font12</font>
+        <height>32</height>
+        <textcolor>6aa5cb</textcolor>
+      </control>
+	  
+      <!-- *** Current visibility label *** -->
+	  
+      <control>
+        <description>current visibility label</description>
+        <type>label</type>
+        <id>0</id>
+        <label>#WorldWeather.TranslationVisibility:</label>
+        <font>font12</font>
+        <height>32</height>
+        <textcolor>6aa5cb</textcolor>
+      </control>
+	  
+      <!-- *** Current wind label *** -->
+	  
+      <control>
+        <description>current wind static label</description>
+        <type>label</type>
+        <id>0</id>
+        <label>#WorldWeather.TranslationWind:</label>
+        <font>font12</font>
+        <height>32</height>
+        <textcolor>6aa5cb</textcolor>
+      </control>
+
+			<!-- :: Current wind speed label :: -->
+		
+			<control>
+				<description>current wind speed label</description>
+				<type>label</type>
+				<id>0</id>
+				<label>#WorldWeather.TranslationWindSpeed</label>
+        <font>font12</font>
+        <height>32</height>
+        <textcolor>6aa5cb</textcolor>
+			</control>
+		
+      <!-- *** Current humidity label *** -->
+	  
+      <control>
+        <description>current humidity static label</description>
+        <type>label</type>
+        <id>0</id>
+        <label>#WorldWeather.TranslationHumidity:</label>
+        <font>font12</font>
+        <height>32</height>
+        <textcolor>6aa5cb</textcolor>
+      </control>
+	  
+      <!-- *** Dewpoint label *** -->
+	  
+      <control>
+        <description>Current Dewpoint label</description>
+        <type>label</type>
+        <id>0</id>
+        <label>#WorldWeather.TranslationDewPoint:</label>
+        <font>font12</font>
+        <height>32</height>
+        <textcolor>6aa5cb</textcolor>
+      </control>
+	  
+    </control>
+	
+	
+    <control>
+      <type>group</type>
+      <description>group element</description>
+      <layout>StackLayout(0, Vertical, true)</layout>
+      <dimColor>0xffffffff</dimColor>
+		  <animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+	    <animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+      <posX>1320</posX>
+      <posY>192</posY>
+			
+		<control>
+      <description>current temp label</description>
+      <type>label</type>
+      <id>0</id>
+      <label>#WorldWeather.TodayTemperature</label>
+      <font>font12</font>
+      <height>32</height>
+      <visible>string.equals(#WorldWeather.TodayTemperatureFeelsLike, )</visible>
+    </control>
+		
+		<control>
+      <description>current temp label</description>
+      <type>label</type>
+      <id>0</id>
+      <label>#WorldWeather.TodayTemperature - #WorldWeather.TranslationTemperatureFeelsLike #WorldWeather.TodayTemperatureFeelsLike</label>
+      <font>font12</font>
+      <height>32</height>
+      <visible>!string.equals(#WorldWeather.TodayTemperatureFeelsLike, )</visible>
+    </control>
+		
+		<control>
+      <description>current condition label</description>
+      <type>label</type>
+      <id>0</id>
+      <label>#WorldWeather.TodayCondition</label>
+      <font>font12</font>
+      <height>32</height>
+      <visible>!string.equals(#WorldWeather.TodayCondition, )</visible>
+    </control>
+		
+		<control>
+      <description>current visibility label</description>
+      <type>label</type>
+      <id>0</id>
+      <label>#WorldWeather.TodayVisibility</label>
+      <font>font12</font>
+      <height>32</height>
+      <visible>!string.equals(#WorldWeather.TodayVisibility, )</visible>
+    </control>
+		
+		<control>
+      <description>current wind label</description>
+      <type>label</type>
+      <id>0</id>
+      <label>#WorldWeather.TodayWindDirection</label>
+      <font>font12</font>
+      <height>32</height>
+      <visible>string.equals(#WorldWeather.TodayWindDirectionDegree, )</visible>
+    </control>
+		
+		<control>
+      <description>current wind label</description>
+      <type>label</type>
+      <id>0</id>
+      <label>#WorldWeather.TodayWindDirection (#WorldWeather.TodayWindDirectionDegree)</label>
+      <font>font12</font>
+      <height>32</height>
+      <visible>!string.equals(#WorldWeather.TodayWindDirectionDegree, )</visible>
+    </control>
+		
+		<control>
+      <description>current wind label</description>
+      <type>label</type>
+      <id>0</id>
+      <label>#WorldWeather.TodayWindSpeed</label>
+      <font>font12</font>
+      <height>32</height>
+      <visible>!string.equals(#WorldWeather.TodayWindSpeed, )</visible>
+    </control>
+		
+		<control>
+      <description>current humidity label</description>
+      <type>label</type>
+      <id>0</id>
+      <label>#WorldWeather.TodayHumidity</label>
+      <font>font12</font>
+      <height>32</height>
+      <visible>string.equals(#WorldWeather.TodayPressure, )</visible>
+    </control>
+		
+		<control>
+      <description>current humidity label</description>
+      <type>label</type>
+      <id>0</id>
+      <label>#WorldWeather.TodayHumidity - #WorldWeather.TodayPressure</label>
+      <font>font12</font>
+      <height>32</height>
+      <visible>!string.equals(#WorldWeather.TodayPressure, )</visible>
+    </control>
+		
+		<control>
+      <description>current dewpoint label</description>
+      <type>label</type>
+      <id>0</id>
+      <label>#WorldWeather.TodayDewPoint</label>
+      <font>font12</font>
+      <height>32</height>
+    </control>
+		
+  </control>
+    
+    <control>
+        <description>current temp label</description>
+        <type>label</type>
+        <id>0</id>
+        <posX>780</posX>
+        <posY>385</posY>
+        <label>#WorldWeather.TodayTemperature</label>
+        <font>AvalonLight32</font>
+        <align>center</align>
+        <textcolor>ffffff</textcolor>
+				<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+				<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+    </control>
+	
+
+    <!-- **************************  Separator lines   ***************************-->
+	
+    <control>
+		<description>divider horizontal</description>
+		<type>image</type>
+		<id>0</id>
+		<posX>662</posX>
+		<posY>480</posY>
+		<width>1103</width>
+		<height>2</height>
+		<texture>weather_divider.png</texture>
+		<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+    </control>
+	
+    <!-- *** Forecast 1 *** -->
+	
+    <control>
+		<description>Day 1 label</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>672</posX>
+		<posY>510</posY>
+		<height>32</height>
+		<width>295</width>
+		<textcolor>6aa5cb</textcolor>
+		<label>#WorldWeather.ForecastDay1Day</label>
+		<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		<font>AvalonLight14</font>
+    </control>
+	
+    <control>
+		<description>Day 1 Hi label</description>
+		<type>label</type>
+		<id>0</id>
+		<width>110</width>
+		<posX>665</posX>
+		<posY>728</posY>
+		<label>#WorldWeather.ForecastDay1High</label>
+		<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		<font>AvalonLight18</font>
+		<textcolor>FFffffff</textcolor>
+    </control>
+	
+    <control>
+		<description>Day 1 low label</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>862</posX>
+		<posY>728</posY>
+		<align>right</align>
+		<width>110</width>
+		<label>/#WorldWeather.ForecastDay1Low</label>
+		<font>AvalonLight18</font>
+		<textcolor>6aa5cb</textcolor>
+		<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+    </control>
+	
+    <control>
+		<description>Day 1 general weather label</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>665</posX>
+		<posY>791</posY>
+		<width>295</width>
+		<label>#WorldWeather.ForecastDay1Condition</label>
+		<font>AvalonLight12</font>
+		<textcolor>6aa5cb</textcolor>
+		<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+    </control>
+	
+    <control>
+		<description>Day 1 icon</description>
+		<type>image</type>
+		<id>0</id>
+		<posX>672</posX>
+		<posY>552</posY>
+		<height>150</height>
+		<width>150</width>
+		<texture>#WorldWeather.ForecastDay1IconImage</texture>
+		<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+    </control>
+	
+    <control>
+		<description>divider</description>
+		<type>image</type>
+		<id>1</id>
+		<posX>664</posX>
+		<posY>784</posY>
+		<height>2</height>
+		<width>201</width>
+		<texture>weather_horizontal_bar.png</texture>
+		<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+		 <animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+    </control>
+
+<!-- *** Day 2 ***	 -->	
+    <control>
+		<description>Day 2 label</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>965</posX>
+		<posY>510</posY>
+		<height>32</height>
+		<width>295</width>
+		<textcolor>6aa5cb</textcolor>
+		<label>#WorldWeather.ForecastDay2Day</label>
+		<font>AvalonLight14</font>
+		<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+    </control>
+	
+    <control>
+		<description>Day 2 Hi label</description>
+		<type>label</type>
+		<id>0</id>
+		<width>110</width>
+		<posX>965</posX>
+		<posY>728</posY>
+		<label>#WorldWeather.ForecastDay2High</label>
+		<font>AvalonLight18</font>
+		<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+    </control>
+	
+    <control>
+		<description>Day 2 low label</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>1162</posX>
+		<posY>728</posY>
+		<align>right</align>
+		<width>110</width>
+		<label>/#WorldWeather.ForecastDay2Low</label>
+		<font>AvalonLight18</font>
+		<textcolor>6aa5cb</textcolor>
+		<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+    </control>
+	
+    <control>
+      <description>Day 2 general weather label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>966</posX>
+      <posY>791</posY>
+      <width>295</width>
+      <label>#WorldWeather.ForecastDay2Condition</label>
+      <font>AvalonLight12</font>
+      <textcolor>6aa5cb</textcolor>
+		<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+    </control>
+	
+    <control>
+      <description>Day 2 icon</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>966</posX>
+      <posY>552</posY>
+      <height>150</height>
+      <width>150</width>
+      <texture>#WorldWeather.ForecastDay2IconImage</texture>
+		<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+    </control>
+	
+    <control>
+      <description>divider</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>965</posX>
+      <posY>784</posY>
+      <height>2</height>
+      <width>201</width>
+      <texture>weather_horizontal_bar.png</texture>
+		<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+    </control>
+
+<!-- *** Day 3 ***	 -->
+
+    <control>
+		<description>Day 3 label</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>1266</posX>
+		<posY>510</posY>
+		<height>32</height>
+		<width>295</width>
+		<textcolor>6aa5cb</textcolor>
+		<label>#WorldWeather.ForecastDay3Day</label>
+		<font>AvalonLight14</font>
+		<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+    </control>
+	
+    <control>
+		<description>Day 3 Hi label</description>
+		<type>label</type>
+		<id>0</id>
+		<width>110</width>
+		<posX>1266</posX>
+		<posY>728</posY>
+		<label>#WorldWeather.ForecastDay3High</label>
+		<font>AvalonLight18</font>
+		<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+    </control>
+	
+    <control>
+		<description>Day 3 low label</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>1463</posX>
+		<posY>728</posY>
+		<align>right</align>
+		<width>110</width>
+		<label>/#WorldWeather.ForecastDay3Low</label>
+		<font>AvalonLight18</font>
+		<textcolor>6aa5cb</textcolor>
+		<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+    </control>
+	
+    <control>
+		<description>Day 3 general weather label</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>1267</posX>
+		<posY>791</posY>
+		<width>295</width>
+		<label>#WorldWeather.ForecastDay3Condition</label>
+		<font>AvalonLight12</font>
+		<textcolor>6aa5cb</textcolor>
+		<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+    </control>
+	
+    <control>
+		<description>Day 3 icon</description>
+		<type>image</type>
+		<id>0</id>
+		<posX>1267</posX>
+		<posY>552</posY>
+		<height>150</height>
+		<width>150</width>
+		<texture>#WorldWeather.ForecastDay3IconImage</texture>
+		<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+    </control>
+	
+    <control>
+		<description>divider</description>
+		<type>image</type>
+		<id>0</id>
+		<posX>1266</posX>
+		<posY>784</posY>
+		<height>2</height>
+		<width>201</width>
+		<texture>weather_horizontal_bar.png</texture>
+		<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+    </control>
+
+<!-- *** Day 4 ***	 -->
+	
+    <control>
+		<description>Day 4 label</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>1570</posX>
+		<posY>510</posY>
+		<height>32</height>
+		<width>295</width>
+		<textcolor>6aa5cb</textcolor>
+		<label>#WorldWeather.ForecastDay4Day</label>
+		<font>AvalonLight14</font>
+		<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+    </control>
+	
+    <control>
+		<description>Day 4 Hi label</description>
+		<type>label</type>
+		<id>0</id>
+		<width>110</width>
+		<posX>1570</posX>
+		<posY>728</posY>
+		<label>#WorldWeather.ForecastDay4High</label>
+		<font>AvalonLight18</font>
+		<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+    </control>
+	
+    <control>
+		<description>Day 4 low label</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>1767</posX>
+		<posY>728</posY>
+		<align>right</align>
+		<width>110</width>
+		<label>/#WorldWeather.ForecastDay4Low</label>
+		<font>AvalonLight18</font>
+		<textcolor>6aa5cb</textcolor>
+		<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+    </control>
+	
+    <control>
+		<description>Day 4 general weather label</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>1571</posX>
+		<posY>791</posY>
+		<width>295</width>
+		<label>#WorldWeather.ForecastDay4Condition</label>
+		<font>AvalonLight12</font>
+		<textcolor>6aa5cb</textcolor>
+		<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+    </control>
+	
+    <control>
+		<description>Day 4 icon</description>
+		<type>image</type>
+		<id>0</id>
+		<posX>1571</posX>
+		<posY>552</posY>
+		<height>150</height>
+		<width>150</width>
+		<texture>#WorldWeather.ForecastDay4IconImage</texture>
+		<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+    </control>
+	
+    <control>
+		<description>divider</description>
+		<type>image</type>
+		<id>0</id>
+		<posX>1570</posX>
+		<posY>784</posY>
+		<height>2</height>
+		<width>201</width>
+		<texture>weather_horizontal_bar.png</texture>
+		<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+    </control>
+ 
+		
+  <!-- *** Location *** -->
+  
+  <control>
+    <description>Location label</description>
+    <type>label</type>
+    <id>0</id>
+    <posX>185</posX>
+    <posY>38</posY>
+    <width>500</width>
+    <label>#(L(8))</label>
+    <textcolor>6aa5cb</textcolor>
+    <font>font22</font>
+  </control>
+  
+  <control>
+    <description>Selected item Label</description>
+    <type>fadelabel</type>
+    <id>1</id>
+    <posX>1832</posX>
+    <posY>956</posY>
+    <width>697</width>
+    <label>#WorldWeather.Location</label>
+    <font>fontB16</font>
+    <align>right</align>
+    <animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+    <animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+  </control>
+	
+  </controls>
+</window>

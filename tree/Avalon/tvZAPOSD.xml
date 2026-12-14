@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>3007</id>
+  <defaultcontrol>213</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <controls>
+  
+	<control>
+		<description>background</description>
+		<type>image</type>
+		<id>0</id>
+		<posX>366</posX>
+		<posY>704</posY>
+		<width>1190</width>
+		<height>376</height>
+		<texture>tv_zaposd_bg.png</texture>
+	</control>
+
+	<control>
+		<description>TV Logo</description>
+		<type>image</type>
+		<id>10</id>
+		<posX>477</posX>
+		<posY>800</posY>
+		<width>150</width>
+		<height>120</height>
+		<texture>#TV.View.thumb</texture>
+		<keepaspectratio>yes</keepaspectratio>
+	</control>
+	
+    <control>
+      <description>Programme</description>
+      <type>textbox</type>
+      <id>36</id>
+      <posX>668</posX>
+	  <width>782</width>
+	  <height>50</height>
+      <posY>774</posY>
+      <label>-</label>
+      <font>fontB20</font>
+    </control>
+	
+	<control>
+		<description>Channel</description>
+		<type>label</type>
+		<id>35</id>
+		<posX>668</posX>
+		<posY>840</posY>
+		<width>782</width>
+		<label>-</label>
+		<font>AvalonLight12</font>
+		<textcolor>6aa5cb</textcolor>
+	</control>
+	
+    <control>
+      <description>Start Time Info</description>
+      <type>label</type>
+      <id>101</id>
+		<posX>668</posX>
+		<posY>897</posY>
+      <label>#TV.View.start</label>
+      <align>left</align>
+     <font>font12</font>
+    </control>
+
+	
+    <control>
+      <description>End Time Info</description>
+      <type>label</type>
+      <id>102</id>
+      <posX>1483</posX>
+      <posY>897</posY>
+      <label>#TV.View.stop</label>
+      <align>right</align>
+      <font>font12</font>
+    </control>
+	
+	<control>
+		<description>progressbar bg</description>
+		<type>image</type>
+		<id>0</id>
+		<posX>774</posX>
+		<posY>903</posY>
+		<width>595</width>
+		<height>18</height>
+		<texture>osd_progress_bg.png</texture>
+	</control>
+	
+    <control>
+		<description>Progress Bar</description>
+		<type>progress</type>
+		<id>1</id>
+		<posX>764</posX>
+		<posY>905</posY>
+		<width>595</width>
+		<height>15</height>
+		<texturebg>-</texturebg>
+		<lefttexture>osd_progress_left.png</lefttexture>
+		<midtexture>osd_progress_mid.png</midtexture>
+		<righttexture>osd_progress_right.png</righttexture>
+		<visible>yes</visible>
+		<label>#TV.View.Percentage</label>
+    </control>
+	
+    <control>
+		<description>rec logo</description>
+		<type>image</type>
+		<id>39</id>
+		<posX>442</posX>
+		<posY>966</posY>
+		<width>44</width>
+		<height>45</height>
+		<texture>osd_is_recording.png</texture>
+    </control>
+	
+	<control>
+		<description>rec</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>507</posX>
+		<posY>972</posY>
+		<width>200</width>
+		<font>font12</font>
+		<label>Recording</label>
+		<textcolor>ffbf0101</textcolor>
+		<visible>Control.IsVisible(39)</visible>
+	</control>
+	
+    <control>
+      <description>On tv NEXT</description>
+      <id>37</id>
+      <type>textbox</type>
+      <width>900</width>
+      <height>37</height>
+      <posX>-2000</posX>
+      <posY>642</posY>
+      <align>left</align>
+      <font>font12</font>
+      <textcolor>FFB2D4F5</textcolor>
+    </control>
+	
+	
+  </controls>
+</window>

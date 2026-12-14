@@ -1,0 +1,7 @@
+_incoming/
+*.log
+*.suo
+*.user
+.vs/
+packaging/indexed.xml
+dist/*.mpe1

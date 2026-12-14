@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="utf-8"?>
+<window>
+  <id>757278</id>
+  <defaultcontrol>300</defaultcontrol>
+  <allowoverlay>yes</allowoverlay>
+  <disabletopbar>no</disabletopbar>
+  <define>#header.label:Logo Manager</define>
+  <controls>
+	
+		<!--            :: BACKGROUNDS ::           	 -->
+		
+    <control>
+      <description>background image</description>
+      <type>image</type>
+      <id>1</id>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>background.png</texture>
+    </control>
+	
+		<control>
+			<description>BG</description>
+			<type>image</type>
+			<id>1</id>
+			<width>1920</width>
+			<height>1080</height>
+			<texture>WorldWeather_overlay.png</texture>
+	    <shouldCache>true</shouldCache>
+			<animation effect="fade" start="100" end="0" time="600" reversible="false">Hidden</animation>
+			<animation effect="fade" start="30" end="100" time="600" reversible="false">Visible</animation>
+			<animation effect="fade" start="0" end="100" time="300" delay="50">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		</control>
+	
+		<control>
+			<description>BG</description>
+			<type>image</type>
+			<id>1</id>
+			<posX>0</posX>
+			<posY>92</posY>
+			<width>1893</width>
+			<height>833</height>
+			<texture>WorldWeather_viewport.png</texture>
+			<shouldCache>true</shouldCache>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+			<animation effect="slide" time="250" start="-1890,0">WindowOpen</animation>
+			<animation effect="slide" time="250" end="-1890,0">WindowClose</animation>
+		</control>
+		
+		<control>
+			<description>background thumbview</description>
+			<type>image</type>
+			<id>2021</id>
+			<posX>0</posX>
+			<posY>92</posY>
+			<width>1893</width>
+			<height>795</height>
+			<texture>viewport_thumbs2.png</texture>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+			<animation effect="slide" time="250" start="-1890,0">WindowOpen</animation>
+			<animation effect="slide" time="250" end="-1890,0">WindowClose</animation>
+		</control>
+
+    <import>common.time.xml</import>
+		
+		<control>
+			<type>label</type>
+			<description>label</description>
+			<id>121</id>
+			<posX>185</posX>
+			<posY>38</posY>
+			<width>500</width>
+			<label>#header.label</label>
+			<textcolor>6aa5cb</textcolor>
+			<font>font22</font>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    	<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+  <control>
+    <description>Country</description>
+    <type>fadelabel</type>
+    <id>1</id>
+    <posX>1832</posX>
+    <posY>956</posY>
+    <width>697</width>
+    <label>Country: #LogoManager.Country</label>
+    <font>fontB16</font>
+    <align>right</align>
+    <animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+    <animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+  </control>
+	
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>10</posX>
+      <posY>252</posY>
+      <width>1903</width>
+      <height>790</height>
+      <texture>viewport_thumbs.png</texture>
+    </control>
+		
+    <control>
+      <description>Local List</description>
+      <type>listcontrol</type>
+      <id>270</id>
+      <posX>55</posX>
+      <posY>300</posY>
+      <height>600</height>
+      <width>1820</width>
+      <textureHeight>100</textureHeight>
+			<image>folder_focus.png</image>
+			<font>AvalonLight14</font>
+			<font2>font2</font2>
+			<spaceBetweenItems>5</spaceBetweenItems>
+			<unfocusedAlpha>150</unfocusedAlpha>
+			<scrollOffset>1</scrollOffset>			
+      <textXOff>-83</textXOff>
+      <textYOff>28</textYOff>
+      <textXOff2>1500</textXOff2>
+      <textYOff2>0</textYOff2>			
+      <dimColor>ffffffff</dimColor>
+      <PinIconXOff>1495</PinIconXOff>
+      <PinIconHeight>100</PinIconHeight>
+      <PinIconWidth>100</PinIconWidth>
+      <keepaspectratio>true</keepaspectratio>
+      <IconXOff>1050</IconXOff>
+      <IconYOff>0</IconYOff>
+      <itemWidth>100</itemWidth>
+      <itemHeight>100</itemHeight>
+      <onright>290</onright>
+      <onleft>260</onleft>
+    </control>
+
+    <control Style="SettingsButton">
+      <description>pack</description>
+      <type>button</type>
+      <id>260</id>
+      <posX>53</posX>
+      <posY>180</posY>
+      <width>400</width>
+      <label>Package: #LogoManager.Package</label>
+      <onright>300</onright>
+      <onleft>290</onleft>
+      <onup>270</onup>
+    </control>
+		
+    <control Style="SettingsButton">
+      <description>Channel Group</description>
+      <type>button</type>
+      <id>300</id>			
+      <posX>503</posX>
+      <posY>180</posY>
+      <width>400</width>
+      <label>Channel Group: #LogoManager.Group</label>
+      <onright>280</onright>
+      <onleft>260</onleft>
+      <onup>270</onup>
+      <ondown>270</ondown>
+    </control>
+		
+	<control Style="SettingsButton">
+      <description>Design</description>
+      <posX>950</posX>
+      <posY>180</posY>
+      <width>408</width>
+      <type>button</type>
+      <id>280</id>
+      <label>Design: #LogoManager.Design</label>
+      <onright>290</onright>
+      <onleft>300</onleft>
+      <onup>270</onup>
+      <ondown>270</ondown>
+    </control>
+		
+    <control Style="SettingsButton">
+      <description>Grab</description>
+      <type>button</type>			
+      <id>290</id>			
+      <posX>1405</posX>
+      <posY>180</posY>
+      <width>400</width>
+      <label>#LogoManager.State</label>
+      <onright>260</onright>
+      <onleft>280</onleft>
+      <onup>270</onup>
+      <ondown>270</ondown>
+    </control>
+		
+    <import>common.overlay.xml</import>    
+		
+  </controls>
+</window>

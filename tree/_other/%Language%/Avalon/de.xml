@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<!-- German (DE) -->
+<!-- Note: English is the fallback for any strings not found in other languages -->
+<!-- Last Updated: 08th November 2011 -->
+<strings>
+  <!-- Skin Updates / Patching GUI -->
+  <string Field="SkinUpdate">Skin Aktualisierung</string>
+  <string Field="UpdateInstall">Update installieren</string>
+  <string Field="NoUpdatesAvailable">Zur Zeit keine Updates verfügbar</string>
+  <string Field="DownloadingPatch">Patch {0} wird heruntergeladen</string>
+  <string Field="DownloadingProgress">{0}KB von {1}KB ({2}%) geladen</string>
+  <string Field="NumPatchesInstalled">Anzahl installierter Patches: {0}</string>
+  <string Field="PatchUpdateComplete">Update zu Skin Version {0} fertiggestellt</string>
+  <string Field="UpdateAvailableHeading">Update verfügbar - Change Log</string>
+  <string Field="mupdateheader">Patch Installer wurde auf den Desktop heruntergeladen</string>
+  <string Field="mupdateline1">Manuelles Update erforderlich - zur Ausführung</string>
+  <string Field="mupdateline2">MediaPortal und/oder Konfiguration schließen</string>
+  <string Field="mupdateline3">und den Patch: {0} ausführen</string>
+  <string Field="mupdateline4">der sich auf Ihrem Desktop befindet</string>
+  <!-- Skin Settings --> 
+  <string Field="SkinSettings">Skin Einstellungen</string>
+  <string Field="SkinUpdateNF">Update verfügbar</string>
+  <string Field="SkinUpdateNF2">zum installieren nach links drücken und bestätigen</string>
+  <string Field="SkinSettingsMovpicsLayout">Filme Information Ansicht</string>
+  <string Field="SkinSettingsSeriesLayout">Serien Information Ansicht</string>
+  <string Field="SkinSettingsThumbview">Vorschaubilder</string>
+  <string Field="SkinSettingsInfo">Zeige Infos</string>
+  <string Field="SkinSettingsPosterHide">Poster in Listenansicht automatisch ausblenden</string>
+  <string Field="SkinSettingsShowRSS">Aktiviere RSS Feeds im BasicHome/Home Menü</string>
+  <string Field="SkinSettingsShowHiddenMenu">Zeige Grafik für verstecktes Menü</string>
+  <string Field="SkinSettingsShow5DayWeather">Zeige 5 Tage Wettervorschau im BasicHome/Home Menü</string>    
+  <string Field="SkinSettingsTV">Fernsehen</string>
+  <string Field="SkinSettingsTVSeries">Serien</string>
+  <string Field="SkinSettingsUpdate">Aktualisierung</string>
+  <string Field="SkinSettingsMovingPictures">Moving Pictures</string>
+  <string Field="SkinSettingsMyFilms">My Films</string>
+  <string Field="Thumbnails">Vorschaubilder</string>
+  <string Field="ThumbnailDefault">Vorschaubilder: Standard</string>
+  <string Field="ThumbnailsNoFanart">Vorschaubilder: ohne Fanart</string>
+  <string Field="ThumbnailXL">Vorschaubilder: XL</string>
+  <string Field="TVMiniGuideSize">TV Mini Guide Größe</string>
+  <string Field="TVMiniGuideRows">TV Mini Guide Zeilen</string> 
+  <string Field="TVMiniGuideThreeRows">TV Mini Guide: 3 Zeilen</string>
+  <string Field="TVMiniGuideEightRows">TV Mini Guide: 8 Zeilen</string>
+	<string Field="TVHomeLayout">TV Home Layout</string>
+	<string Field="TVHomeLayoutDefault">TV Home Layout: Standard</string>
+	<string Field="TVHomeLayoutButtonsLeft">TV Home Layout: Buttons links</string>
+  <string Field="TVGuideSize">TV Guide Größe</string> 
+  <string Field="TVGuideEightRows">TV Guide: 8 Zeilen</string>
+  <string Field="TVGuideTenRows">TV Guide: 10 Zeilen</string>
+  <string Field="SkinSettingsMisc">Verschiedenes</string>  
+  <string Field="Widebanner">Breite Banner</string>
+  <string Field="WidebannerDefault">Breite Banner: Standard</string>
+  <string Field="WidebannerNoFanart">Breite Banner: ohne Fanart</string>
+  <string Field="UnfocusedAlpha">Transparenz für Vorschaubilder und Liste</string>
+  <string Field="UnfocusedAlphaMenuLists">Unmarkierte Elemente: {0}</string>
+  <string Field="UnfocusedAlphaMenuThumbs">Unmarkierte Vorschaubilder: {0}</string>
+  <string Field="UnfocusedAlphaInvalidLine1">Ungültiger Wert, geben Sie einen Wert</string>
+  <string Field="UnfocusedAlphaInvalidLine2">zwischen 0 - 255 ein.</string>
+  <string Field="UnfocusedAlphaInvalidLine3">0 % Transparenz = 255, 100 % Transparenz = 0</string>
+  <string Field="RestoreDefaults">Voreinstellungen laden</string>
+  <string Field="ConfigRequiresRestartLine1">Die folgenden Einstellungsänderungen werden</string>
+  <string Field="ConfigRequiresRestartLine2">nach einem Neustart von Mediaportal sichtbar.</string>
+  <string Field="ConfigRequiresRestartLine3">Möchten Sie Mediaportal jetzt neustarten?</string>
+  <string Field="UseLargeFonts">Größere Schrift</string>
+  <string Field="TrailerSite">Trailer Suchseite auswählen</string>
+  <string Field="ListColors">Farben Listenansicht</string>
+  <string Field="ListDefaultColor">Standard: {0}</string>
+  <string Field="ListText2Color">Text 2: {0}</string>
+  <string Field="ListText3Color">Text 3: {0}</string>
+  <string Field="ListWatchedColor">Gesehene Elemente: {0}</string>
+  <string Field="ListRemoteColor">Nicht vorhandene Elemente: {0}</string>
+  <string Field="ListColorInvalidLine1">Ungültiger Farbcode, bitte einen</string>
+  <string Field="ListColorInvalidLine2">gültigen HEX code eingeben z.B. für Rot FF0000.</string>
+  <string Field="ListColorInvalidLine3">'255' Rot, '0' Grün, und '0' Blau.</string>
+  <string Field="CustomColor">Benutzerdefiniert</string>
+  <string Field="UseWeatherInfoservice">Benutze Infoservice für Wetter im BasicHome (BBC Weather plugin)</string>
+  <!-- TV -->
+  <string Field="Recording">Aufnahme</string>
+  <!-- TVSeries -->
+  <string Field="View">Ansicht</string> 
+  <!-- MovingPictures/MyFilms -->  
+  <string Field="Runtime">Laufzeit</string>
+  <string Field="ReleaseDate">Veröffentlicht</string>
+  <string Field="Minutes">minuten</string>
+  <string Field="Overview">Start/Übersicht</string>
+  <string Field="Description">Beschreibung</string>
+  <string Field="Comments">Kommentare</string>
+  <string Field="Actors">Darsteller</string>
+  <string Field="Techinfo">Technische Infos</string>
+  <string Field="VideoFormat">Video Format</string>
+  <string Field="Resolution">Auflösung</string>
+  <string Field="Framerate">Wiederholrate</string>
+  <string Field="AudioFormat">Audio Format</string>
+  <string Field="AudioChannels">Audio Kanäle</string>
+  <string Field="DateAdded">Hinzugefügt</string>
+  <string Field="MediaType">Medientyp</string>
+  <string Field="InfoUrl">Info URL</string>
+  <string Field="Source">Quellpfad</string>
+  <string Field="Aspectratio">Bildverhältnis</string>
+  <string Field="WatchedCount">Gesehen</string>
+  <string Field="AddToWatchList">Film zur Beobachtungsliste hinzufügen</string>
+  <string Field="Rate">Film bewerten</string>
+  <string Field="Trakt">Trakt</string>
+  <string Field="Watchlist">Beobachtungsliste</string>
+  <string Field="Recommendations">Empfehlungen</string>
+  <string Field="Trending">Aktuelle Trends</string>
+  <string Field="Shouts">Shouts</string>
+  <string Field="AddToList">Film zur Liste hinzufügen</string>
+  <string Field="RelatedMovies">Ähnliche Filme</string>
+  <!-- Latest Media -->  
+  <string Field="LatestMovies">Neueste Filme</string>
+  <string Field="LatestEpisodes">Neueste Episoden</string> 
+  <string Field="LatestMusic">Neueste Musik</string> 
+  <string Field="LatestRecordings">Neueste Aufnahmen</string>
+  <string Field="LatestPictures">Neueste Bilder</string>
+  <!-- Misc -->   
+  <string Field="FanartScraping">Lade Fanart</string> 
+  <string Field="ReturnListMovies">Press left to return to movie list</string> 
+  <string Field="ReturnListSeries">Press left to return to series list</string> 
+  <string Field="Watched">Gesehen</string>    
+  <string Field="UnWatched">Ungesehen</string>
+  <string Field="SearchMusic">Musiksuche</string>
+  <string Field="SearchPhrase">Suchbegriff</string>
+  <string Field="SearchHistory">Suchverlauf</string>
+  <string Field="SearchFields">Suchfelder</string>
+  <string Field="SearchType">Suchart</string>
+  <string Field="CaseSensitive">Groß-/Kleinschreibung</string>
+  <string Field="Lastplayed">Zuletzt gespielt</string>
+  <string Field="Filename">Dateiname</string>
+  <string Field="Playcount">Gespielt</string>
+  <string Field="Home">Home</string> 
+</strings>

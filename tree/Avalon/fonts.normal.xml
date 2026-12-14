@@ -1,0 +1,459 @@
+<fonts>
+
+<font>
+	<name>font2</name>
+	<filename>MayaType UI</filename>
+	<height>10</height>
+	<start>0</start>
+	<end>1536</end>
+	<bold>no</bold>
+</font>
+
+<font>
+	<name>font11</name>
+	<filename>AvalonType</filename>
+	<height>11</height>
+	<start>0</start>
+	<end>1536</end>
+</font>
+
+<font>
+	<name>font12</name>
+	<filename>AvalonType</filename>
+	<height>12</height>
+	<start>0</start>
+	<end>1536</end>
+</font>
+
+<font>
+	<name>font22</name>
+	<filename>AvalonType</filename>
+	<height>22</height>
+	<start>0</start>
+	<end>1536</end>
+</font>
+
+<font>
+	<name>fontB11</name>
+	<filename>AvalonType Bold</filename>
+	<height>11</height>
+	<start>0</start>
+	<end>1536</end>
+	<bold>yes</bold>
+</font>
+
+<font>
+	<name>fontB12</name>
+	<filename>AvalonType Bold</filename>
+	<height>12</height>
+	<start>0</start>
+	<end>1536</end>
+	<bold>yes</bold>
+</font>
+
+<font>
+	<name>fontB14</name>
+	<filename>AvalonType Bold</filename>
+	<height>14</height>
+	<start>0</start>
+	<end>1536</end>
+	<bold>yes</bold>
+</font>
+
+<font>
+	<name>fontB16</name>
+	<filename>AvalonType Bold</filename>
+	<height>16</height>
+	<start>0</start>
+	<end>1536</end>
+	<bold>yes</bold>
+</font>
+
+<font>
+	<name>fontB20</name>
+	<filename>AvalonType Bold</filename>
+	<height>20</height>
+	<start>0</start>
+	<end>1536</end>
+	<bold>yes</bold>
+</font>
+
+<font>
+	<name>fontB22</name>
+	<filename>AvalonType Bold</filename>
+	<height>22</height>
+	<start>0</start>
+	<end>1536</end>
+	<bold>yes</bold>
+</font>
+
+<font>
+	<name>fontB26</name>
+	<filename>AvalonType Bold</filename>
+	<height>26</height>
+	<start>0</start>
+	<end>1536</end>
+	<bold>yes</bold>
+</font>
+
+<font>
+	<name>AvalonLight10</name>
+	<filename>AvalonType Light</filename>
+	<height>10</height>
+	<start>0</start>
+	<end>1536</end>
+	<bold>no</bold>
+</font>
+
+<font>
+	<name>AvalonLight11</name>
+	<filename>AvalonType Light</filename>
+	<height>11</height>
+	<start>0</start>
+	<end>1536</end>
+	<bold>no</bold>
+</font>
+
+<font>
+	<name>AvalonLight12</name>
+	<filename>AvalonType Light</filename>
+	<height>12</height>
+	<start>0</start>
+	<end>1536</end>
+	<bold>no</bold>
+</font>
+
+<font>
+	<name>AvalonLight14</name>
+	<filename>AvalonType Light</filename>
+	<height>14</height>
+	<start>0</start>
+	<end>1536</end>
+	<bold>no</bold>
+</font>
+
+<font>
+	<name>AvalonLight16</name>
+	<filename>AvalonType Light</filename>
+	<height>16</height>
+	<start>0</start>
+	<end>1536</end>
+	<bold>no</bold>
+</font>
+
+<font>
+	<name>AvalonLight18</name>
+	<filename>AvalonType Light</filename>
+	<height>18</height>
+	<start>0</start>
+	<end>1536</end>
+	<bold>no</bold>
+</font>
+
+
+<font>
+	<name>AvalonLight20</name>
+	<filename>AvalonType Light</filename>
+	<height>20</height>
+	<start>0</start>
+	<end>1536</end>
+	<bold>no</bold>
+</font>
+
+<font>
+	<name>AvalonLight32</name>
+	<filename>AvalonType Light</filename>
+	<height>32</height>
+	<start>0</start>
+	<end>1536</end>
+	<bold>no</bold>
+</font>
+
+<font>
+	<name>font9</name>
+	<filename>AvalonType</filename>
+	<height>9</height>
+	<start>0</start>
+	<end>1536</end>
+	<bold>no</bold>
+</font>
+
+<font>
+	<name>font10</name>
+	<filename>AvalonType</filename>
+	<height>10</height>
+	<start>0</start>
+	<end>1536</end>
+	<bold>no</bold>
+</font>
+
+<font>
+	<name>font101</name>
+	<filename>AvalonType</filename>
+	<height>10</height>
+	<start>0</start>
+	<end>1536</end>
+	<bold>no</bold>
+</font>
+
+<font>
+	<name>font10bold</name>
+	<filename>AvalonType Bold</filename>
+	<height>10</height>
+	<start>0</start>
+	<end>1536</end>
+	<bold>yes</bold>
+</font>
+
+<font>
+	<name>font12bold</name>
+	<filename>AvalonType Bold</filename>
+	<height>12</height>
+	<start>0</start>
+	<end>1536</end>
+	<bold>yes</bold>
+</font>
+
+<font>
+	<name>font14</name>
+	<filename>AvalonType</filename>
+	<height>14</height>
+	<start>0</start>
+	<end>1536</end>
+	<bold>no</bold>
+</font>
+
+<font>
+	<name>font16</name>
+	<filename>AvalonType</filename>
+	<height>16</height>
+	<start>0</start>
+	<end>1536</end>
+	<bold>no</bold>
+</font>
+
+<font>
+	<name>font18</name>
+	<filename>AvalonType</filename>
+	<height>18</height>
+	<start>0</start>
+	<end>1536</end>
+	<bold>no</bold>
+</font>
+
+<font>
+	<name>font24</name>
+	<filename>AvalonType</filename>
+	<height>24</height>
+	<start>0</start>
+	<end>1536</end>
+	<bold>no</bold>
+</font>
+
+<font>
+	<name>font32</name>
+	<filename>AvalonType</filename>
+	<height>32</height>
+	<start>0</start>
+	<end>1536</end>
+	<bold>no</bold>
+</font>
+
+<font>
+	<name>10</name>
+	<filename>AvalonType</filename>
+	<height>10</height>
+	<start>0</start>
+	<end>1536</end>
+	<bold>no</bold>
+</font>
+
+<font>
+	<name>menu</name>
+	<filename>AvalonType</filename>
+	<height>12</height>
+	<start>0</start>
+	<end>1536</end>
+	<bold>no</bold>
+</font>
+
+<font>
+	<name>-</name>
+	<filename>AvalonType</filename>
+	<height>12</height>
+	<start>0</start>
+	<end>1536</end>
+	<bold>no</bold>
+</font>
+
+<font>
+	<name>dingbats</name>
+	<filename>AvalonType</filename>
+	<height>12</height>
+	<start>0</start>
+	<end>1536</end>
+	<bold>no</bold>
+</font>
+
+<font>
+	<name>AvalonLight1</name>
+	<filename>AvalonType Light</filename>
+	<height>11</height>
+	<start>0</start>
+	<end>1536</end>
+	<bold>no</bold>
+</font>
+
+<font>
+	<name>AvalonLight9</name>
+	<filename>AvalonType Light</filename>
+	<height>9</height>
+	<start>0</start>
+	<end>1536</end>
+	<bold>no</bold>
+</font>
+
+<font>
+	<name>AvalonLightB12</name>
+	<filename>AvalonType Bold</filename>
+	<height>12</height>
+	<start>0</start>
+	<end>1536</end>
+	<bold>yes</bold>
+</font>
+
+<font>
+	<name>Segoe Light12</name>
+	<filename>AvalonType Light</filename>
+	<height>12</height>
+	<start>0</start>
+	<end>1536</end>
+	<bold>no</bold>
+</font>
+
+<font>
+	<name>Segoe Light14</name>
+	<filename>AvalonType Light</filename>
+	<height>14</height>
+	<start>0</start>
+	<end>1536</end>
+	<bold>no</bold>
+</font>
+
+<font>
+	<name>Segoe Light18</name>
+	<filename>AvalonType Light</filename>
+	<height>18</height>
+	<start>0</start>
+	<end>1536</end>
+	<bold>no</bold>
+</font>
+
+<font>
+	<name>Segoe Light22</name>
+	<filename>AvalonType Light</filename>
+	<height>22</height>
+	<start>0</start>
+	<end>1536</end>
+	<bold>no</bold>
+</font>
+
+<font>
+	<name>Segoe Light40</name>
+	<filename>AvalonType Light</filename>
+	<height>40</height>
+	<start>0</start>
+	<end>1536</end>
+	<bold>no</bold>
+</font>
+
+<font>
+	<name>TitanLight12</name>
+	<filename>AvalonType Light</filename>
+	<height>12</height>
+	<start>0</start>
+	<end>1536</end>
+	<bold>no</bold>
+</font>
+
+<font>
+	<name>TitanLight16</name>
+	<filename>AvalonType Light</filename>
+	<height>16</height>
+	<start>0</start>
+	<end>1536</end>
+	<bold>no</bold>
+</font>
+
+<font>
+	<name>TitanLight20</name>
+	<filename>AvalonType Light</filename>
+	<height>20</height>
+	<start>0</start>
+	<end>1536</end>
+	<bold>no</bold>
+</font>
+
+<font>
+	<name>TitanLight32</name>
+	<filename>AvalonType Light</filename>
+	<height>32</height>
+	<start>0</start>
+	<end>1536</end>
+	<bold>no</bold>
+</font>
+
+<font>
+	<name>mediastream10</name>
+	<filename>AvalonType</filename>
+	<height>10</height>
+	<start>0</start>
+	<end>1536</end>
+	<bold>no</bold>
+</font>
+
+<font>
+	<name>mediastream11c</name>
+	<filename>AvalonType</filename>
+	<height>11</height>
+	<start>0</start>
+	<end>1536</end>
+	<bold>no</bold>
+</font>
+
+<font>
+	<name>mediastream11tc</name>
+	<filename>AvalonType</filename>
+	<height>11</height>
+	<start>0</start>
+	<end>1536</end>
+	<bold>no</bold>
+</font>
+
+<font>
+	<name>mediastream12tcb</name>
+	<filename>AvalonType Bold</filename>
+	<height>12</height>
+	<start>0</start>
+	<end>1536</end>
+	<bold>yes</bold>
+</font>
+
+<font>
+	<name>mediastream16</name>
+	<filename>AvalonType</filename>
+	<height>16</height>
+	<start>0</start>
+	<end>1536</end>
+	<bold>no</bold>
+</font>
+
+<font>
+	<name>mediastream16tcb</name>
+	<filename>AvalonType Bold</filename>
+	<height>16</height>
+	<start>0</start>
+	<end>1536</end>
+	<bold>yes</bold>
+</font>
+</fonts>

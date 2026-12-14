@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+<id>30</id>
+<defaultcontrol>2</defaultcontrol>
+<allowoverlay>yes</allowoverlay>
+<define>#header.label:#selecteditem</define>
+<controls>
+
+	<import>common.window.radio.xml</import>
+	<import>common.time.xml</import>
+	
+	<control>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+		<type>label</type>
+		<id>1</id>
+		<posX>185</posX>
+		<posY>38</posY>
+		<width>500</width>
+		<label>665</label>
+		<textcolor>6aa5cb</textcolor>
+		<font>font22</font>
+		<visible>facadeview.list | facadeview.smallicons | facadeview.largeicons</visible>
+	</control>
+
+	<import>common.facade.xml</import>
+		
+	<control>
+		<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		<description>Poster glow</description>
+		<type>image</type>
+		<id>1</id>
+		<posX>695</posX>
+		<posY>101</posY>
+		<width>485</width>
+		<height>486</height>
+		<texture>list_music_glow.png</texture>
+		<visible>[facadeview.list+Control.IsVisible(50)]</visible>
+	</control>
+	
+	<control>
+		<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		<id>0</id>
+		<type>image</type>
+		<posX>762</posX>
+		<posY>169</posY>
+		<width>350</width>
+		<height>350</height>
+		<visible>facadeview.list+[!control.hasthumb(500)|string.equals(#selectedthumb,defaultFolderBig.png)]</visible>
+		<texture flipY="true" diffuse="Thumb_Mask.png" mask="music_listview_mask.png">DefaultMyradioBig.png</texture>
+	</control>
+	
+	<control>
+		<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+		<description>Cover Art</description>
+		<type>image</type>
+		<id>500</id>
+		<posX>762</posX>
+		<posY>169</posY>
+		<width>350</width>
+		<height>350</height>
+		<texture flipY="true" diffuse="Thumb_Mask.png" mask="music_listview_mask.png">#selectedthumb</texture>
+		<visible>[facadeview.list+Control.IsVisible(50)+!string.equals(#selectedthumb,defaultFolderBig.png)]</visible>
+	</control>
+
+	<import>common.overlay.xml</import>
+	<import>myradio.hiddenmenu.xml</import>		
+
+</controls>
+</window>

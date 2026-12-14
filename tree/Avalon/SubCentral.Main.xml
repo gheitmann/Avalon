@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<window>
+	<controls>
+
+		<control>
+			<type>textbox</type>
+			<id>912</id>
+			<posX>297</posX>
+			<posY>360</posY>
+			<width>1250</width>
+			<height>580</height>
+			<label>#SubCentral.About</label>
+			<font>AvalonLight12</font>
+			<onleft>202</onleft>
+			<onright>50</onright>
+			<onup>912</onup>
+			<ondown>912</ondown>
+			<spinWidth>30</spinWidth>
+			<spinHeight>30</spinHeight>
+			<spinPosX>1460</spinPosX>
+			<spinPosY>910</spinPosY>
+			<spinAlign>right</spinAlign>
+			<spinCanFocus>yes</spinCanFocus>
+			<visible>Control.IsVisible(101)</visible>
+			<animation effect="fade" time="250">WindowClose</animation>	
+			<animation effect="fade" time="0">WindowOpen</animation>	
+		</control>
+		
+	</controls>
+</window>

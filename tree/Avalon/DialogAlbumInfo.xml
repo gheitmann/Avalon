@@ -1,0 +1,276 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+<id>2001</id>
+<defaultcontrol>5</defaultcontrol>
+<allowoverlay>no</allowoverlay>
+<controls>
+
+	<control>
+		<description>background image</description>
+		<type>image</type>
+		<id>0</id>
+		<width>1920</width>
+		<height>1080</height>
+		<texture>semi_trans_back_general_menu.png</texture>
+		<animation effect="fade" time="450">windowopen</animation>
+		<animation effect="fade" time="400">windowclose</animation>
+	</control>
+	
+	<control>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="0">WindowClose</animation>
+		<animation effect="slide" start="0,150" end="0,0" tween="quadratic" easing="in" time="200" delay="0">WindowOpen</animation>
+		<description>listcontrol background</description>
+		<type>image</type>
+		<id>1</id>
+		<posX>202</posX>
+		<posY>179</posY>
+		<width>1518</width>
+		<height>872</height>
+		<texture>myfilms_details_bg.png</texture>
+	</control>
+	
+	<control>
+		<description>Album art</description>
+		<type>image</type>
+		<id>500</id>
+		<posX>287</posX>
+		<posY>265</posY>
+		<width>409</width>
+		<height>409</height>
+		<texture>#AlbumInfo.Thumb</texture>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="0">WindowClose</animation>
+		<animation effect="slide" start="0,250" end="0,0" tween="quadratic" easing="in" time="200" delay="0">WindowOpen</animation>
+	</control>
+   
+ 	<control>
+		<description>Album value</description>	
+		<type>label</type>
+		<id>1</id>
+		<posX>750</posX>
+		<posY>253</posY>
+		<textcolor>6aa5cb</textcolor>
+		<font>font22</font>
+		<label>#selecteditem</label>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="0">WindowClose</animation>
+		<animation effect="slide" start="0,250" end="0,0" tween="quadratic" easing="in" time="200" delay="0">WindowOpen</animation>
+	</control>
+ 
+ 	<control>
+		<description>Album label</description>	
+		<type>label</type>
+		<id>0</id>
+		<posX>750</posX>
+		<posY>340</posY>
+		<textcolor>6aa5cb</textcolor>
+		<font>AvalonLight12</font>
+		<label>Album</label>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="0">WindowClose</animation>
+		<animation effect="slide" start="0,250" end="0,0" tween="quadratic" easing="in" time="200" delay="0">WindowOpen</animation>
+	</control>
+	
+	<control>
+		<description>Album value</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>951</posX>
+		<posY>340</posY>
+		<width>800</width>
+		<label>#AlbumInfo.Title</label>
+		<textcolor>6aa5cb</textcolor>
+		<font>AvalonLight12</font>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="0">WindowClose</animation>
+		<animation effect="slide" start="0,250" end="0,0" tween="quadratic" easing="in" time="200" delay="0">WindowOpen</animation>
+	</control>
+	
+	<control>
+		<description>Artist label</description>	
+		<type>label</type>
+		<id>0</id>
+		<posX>750</posX>
+		<posY>378</posY>
+		<textcolor>6aa5cb</textcolor>
+		<font>AvalonLight12</font>
+		<label>Albumartist</label>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="0">WindowClose</animation>
+		<animation effect="slide" start="0,250" end="0,0" tween="quadratic" easing="in" time="200" delay="0">WindowOpen</animation>
+	</control>
+	
+	<control>
+		<description>Artist value</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>951</posX>
+		<posY>378</posY>
+		<width>800</width>
+		<textcolor>6aa5cb</textcolor>
+		<font>AvalonLight12</font>
+		<label>#AlbumInfo.Artist</label>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="0">WindowClose</animation>
+		<animation effect="slide" start="0,250" end="0,0" tween="quadratic" easing="in" time="200" delay="0">WindowOpen</animation>
+	</control>
+	
+	<control>
+		<description>Genre</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>750</posX>
+		<posY>450</posY>
+		<label>#(string.rtrim(L(174),' :'))</label>
+		<textcolor>6aa5cb</textcolor>
+		<font>AvalonLight12</font>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="0">WindowClose</animation>
+		<animation effect="slide" start="0,250" end="0,0" tween="quadratic" easing="in" time="200" delay="0">WindowOpen</animation>
+	</control>
+	
+	<control>
+		<description>Year</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>750</posX>
+		<posY>414</posY>
+		<label>#(string.rtrim(L(201),' :'))</label>
+		<textcolor>6aa5cb</textcolor>
+		<font>AvalonLight12</font>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="0">WindowClose</animation>
+		<animation effect="slide" start="0,250" end="0,0" tween="quadratic" easing="in" time="200" delay="0">WindowOpen</animation>
+	</control>
+
+	<control>
+		<description>Rating</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>750</posX>
+		<posY>486</posY>
+		<label>#(string.rtrim(L(173),' :'))</label>
+		<textcolor>6aa5cb</textcolor>
+		<font>AvalonLight12</font>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="0">WindowClose</animation>
+		<animation effect="slide" start="0,250" end="0,0" tween="quadratic" easing="in" time="200" delay="0">WindowOpen</animation>
+	</control>
+
+
+	<control>
+		<description>Genre value</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>951</posX>
+		<posY>450</posY>
+		<width>560</width>
+		<label>#AlbumInfo.Genre</label>
+		<textcolor>6aa5cb</textcolor>
+		<font>AvalonLight12</font>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="0">WindowClose</animation>
+		<animation effect="slide" start="0,250" end="0,0" tween="quadratic" easing="in" time="200" delay="0">WindowOpen</animation>
+	</control>
+
+	<control>
+		<description>Year value</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>951</posX>
+		<posY>414</posY>
+		<label>#AlbumInfo.Year</label>
+		<textcolor>6aa5cb</textcolor>
+		<font>AvalonLight12</font>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="0">WindowClose</animation>
+		<animation effect="slide" start="0,250" end="0,0" tween="quadratic" easing="in" time="200" delay="0">WindowOpen</animation>
+	</control>
+	
+	<control>
+		<description>Rating value</description>
+		<type>label</type>
+		<id>0</id>
+		<posX>951</posX>
+		<posY>486</posY>
+		<label>#AlbumInfo.Rating</label>
+		<textcolor>6aa5cb</textcolor>
+		<font>AvalonLight12</font>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="0">WindowClose</animation>
+		<animation effect="slide" start="0,250" end="0,0" tween="quadratic" easing="in" time="200" delay="0">WindowOpen</animation>
+	</control>
+
+	<control>
+		<description>textarea</description>
+		<type>textboxscrollup</type>
+		<id>0</id>
+		<posX>750</posX>
+		<posY>528</posY>
+		<width>860</width>
+		<height>350</height>
+		<font>AvalonLight12</font>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="0">WindowClose</animation>
+		<animation effect="slide" start="0,250" end="0,0" tween="quadratic" easing="in" time="200" delay="0">WindowOpen</animation>
+		<label>#AlbumInfo.Review</label>
+		<visible>skin.hassetting(#AlbumInfo.ShowTracks)</visible>
+	</control>
+	
+	<control>
+		<description>textarea</description>
+		<type>textboxscrollup</type>
+		<id>40</id>
+		<posX>750</posX>
+		<posY>528</posY>
+		<width>860</width>
+		<height>350</height>
+		<font>AvalonLight12</font>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="0">WindowClose</animation>
+		<animation effect="slide" start="0,250" end="0,0" tween="quadratic" easing="in" time="200" delay="0">WindowOpen</animation>
+		<label>#AlbumInfo.Tracks</label>
+		<visible>!skin.hassetting(#AlbumInfo.ShowTracks)</visible>
+	</control>	
+
+	<control>
+		<description>Tracks/Review</description>
+		<type>button</type>
+		<id>5</id>
+		<posX>435</posX>
+		<posY>753</posY>
+		<width>261</width>
+		<height>58</height>
+		<label>182</label>
+		<onleft>5</onleft>
+		<onright>4</onright>
+		<onup>6</onup>
+		<ondown>6</ondown>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="0">WindowClose</animation>
+		<animation effect="slide" start="0,250" end="0,0" tween="quadratic" easing="in" time="200" delay="0">WindowOpen</animation>
+		<onclick>#(skin.togglesetting('#AlbumInfo.ShowTracks'))</onclick>
+		<label>#(L(183)) /#(L(182))</label>
+	</control>
+	
+	<control>
+		<description>Refresh</description>
+		<type>button</type>
+		<id>6</id>
+		<posX>435</posX>
+		<posY>812</posY>
+		<width>261</width>
+		<height>58</height>
+		<label>184</label>
+		<onleft>6</onleft>
+		<onright>4</onright>
+		<onup>5</onup>
+		<ondown>5</ondown>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="0">WindowClose</animation>
+		<animation effect="slide" start="0,250" end="0,0" tween="quadratic" easing="in" time="200" delay="0">WindowOpen</animation>
+	</control>
+
+</controls>
+</window>

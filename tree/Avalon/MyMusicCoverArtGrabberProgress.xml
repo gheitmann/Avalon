@@ -1,0 +1,246 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+<id>509</id>
+<defaultcontrol>30</defaultcontrol>
+<allowoverlay>no</allowoverlay>
+<controls>
+
+ 	<control>
+		<description>BG</description>
+		<type>image</type>
+		<id>1</id>
+		<width>1920</width>
+		<height>1080</height>
+	</control>
+
+	<control>
+		<description>viewport</description>
+		<type>image</type>
+		<id>0</id>
+		<posX>0</posX>
+		<posY>92</posY>
+		<width>1893</width>
+		<height>795</height>
+		<texture>viewport_settings.png</texture>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+		<animation effect="slide" time="250" start="-1890,0">WindowOpen</animation>
+		<animation effect="slide" time="250" end="-1890,0">WindowClose</animation>
+	</control>
+	
+	<import>common.time.xml</import>
+
+	<control>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="250">WindowClose</animation>
+		<type>label</type>
+		<id>1</id>
+		<posX>185</posX>
+		<posY>38</posY>
+		<width>500</width>
+		<label>2</label>
+		<textcolor>6aa5cb</textcolor>
+		<font>AvalonLight20</font>
+	</control>
+
+	<control>
+		<description>RSS background</description>
+		<type>image</type>
+		<id>0</id>
+		<posX>0</posX>
+		<posY>829</posY>
+		<width>1865</width>
+		<height>96</height>
+		<texture>basichome_rss_bg.png</texture>
+		<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+	</control>
+
+	<control>
+		<type>label</type>
+		<description>Folder value</description>
+		<id>12</id>
+		<posX>1832</posX>
+		<posY>956</posY>
+		<width>1170</width>
+		<label>-</label>
+		<font>fontB16</font>
+		<align>right</align>
+		<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+	</control>
+	
+	<control>
+		<type>image</type>
+		<description>Amazon Logo image</description>
+		<id>3</id>
+		<posX>-2500</posX>
+		<posY>620</posY>
+		<width>167</width>
+		<height>56</height>
+		<texture>amazonlogo.png</texture>
+		<centered>yes</centered>
+		<keepaspectratio>yes</keepaspectratio>
+	</control>
+
+	<control>
+		<type>image</type>
+		<id>100</id>
+		<posX>488</posX>
+		<posY>482</posY>
+		<width>613</width>
+		<texture>osd_progress_background_medium.png</texture>
+	</control>
+
+	<control>
+		<type>image</type>
+		<id>101</id>
+		<posX>488</posX>
+		<posY>566</posY>
+		<width>613</width>
+		<texture>osd_progress_background_medium.png</texture>
+	</control>
+
+	<control>
+		<type>fadelabel</type>
+		<description>Overall progress label</description>
+		<id>10</id>
+		<posX>488</posX>
+		<posY>600</posY>
+		<width>773</width>
+		<label>-</label>
+		<font>font11</font>		
+		<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+	</control>
+
+	<control>
+		<type>fadelabel</type>
+		<description>Current cover progress label</description>
+		<id>11</id>
+		<posX>488</posX>
+		<posY>516</posY>
+		<width>773</width>
+		<label>-</label>
+		<font>font11</font>		
+		<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+	</control>
+
+	<control>
+		<type>fadelabel</type>
+		<description>Current album value</description>
+		<id>13</id>
+		<posX>488</posX>
+		<posY>453</posY>
+		<width>773</width>
+		<label>-</label>
+		<font>font11</font>
+		<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+	</control>
+
+	<control>
+		<type>fadelabel</type>
+		<description>search info label</description>
+		<id>14</id>
+		<posX>488</posX>
+		<posY>428</posY>
+		<width>773</width>
+		<label>-</label>
+		<font>font11</font>
+		<animation effect="fade" start="0" end="100" time="300" delay="350">WindowOpen</animation>
+		<animation effect="fade" start="100" end="0" time="0" delay="0">WindowClose</animation>
+	</control>
+
+	<control>
+		<type>progress</type>
+		<description>Overall progress control</description>
+		<id>20</id>
+		<posX>469</posX>
+		<posY>566</posY>
+		<width>652</width>
+	</control>
+
+	<control>
+		<type>progress</type>
+		<description>Current cover progress control</description>
+		<id>21</id>
+		<posX>469</posX>
+		<posY>482</posY>
+		<width>652</width>
+	</control>
+
+	<control>
+		<type>checkmark</type>
+		<description>Skip existing checkmark</description>
+		<id>40</id>
+		<posX>655</posX>
+		<posY>156</posY>
+		<onleft>31</onleft>
+		<onright>31</onright>
+		<onup>40</onup>
+		<ondown>41</ondown>
+		<align>right</align>
+		<disabledcolor>BFFFFFFF</disabledcolor>
+		<textureFocus>check-box.png</textureFocus>
+		<textureNoFocus>check-boxNF.png</textureNoFocus>
+		<label>4500</label>
+	</control>
+
+	<control>
+		<type>checkmark</type>
+		<description>Save to album folder checkmark</description>
+		<id>41</id>
+		<posX>655</posX>
+		<posY>196</posY>
+		<onleft>31</onleft>
+		<onright>31</onright>
+		<onup>40</onup>
+		<ondown>42</ondown>
+		<align>right</align>
+		<disabledcolor>BFFFFFFF</disabledcolor>
+		<textureFocus>check-box.png</textureFocus>
+		<textureNoFocus>check-boxNF.png</textureNoFocus>
+		<label>4501</label>
+	</control>
+
+	<control>
+		<type>checkmark</type>
+		<description>Save to thumbs folder</description>
+		<id>42</id>
+		<posX>655</posX>
+		<posY>236</posY>
+		<onleft>31</onleft>
+		<onright>31</onright>
+		<onup>41</onup>
+		<ondown>30</ondown>
+		<align>right</align>
+		<disabledcolor>BFFFFFFF</disabledcolor>
+		<textureFocus>check-box.png</textureFocus>
+		<textureNoFocus>check-boxNF.png</textureNoFocus>
+		<label>4502</label>
+	</control>
+	
+	<control>
+		<type>button</type>
+		<description>Start button</description>
+		<id>30</id>
+		<posX>122</posX>
+		<posY>321</posY>
+		<label>335</label>
+		<width>350</width>
+	</control>
+
+	<control>
+		<type>button</type>
+		<description>Cancel button</description>
+		<id>31</id>
+		<posX>122</posX>
+		<posY>386</posY>
+		<label>4517</label>
+		<width>350</width>
+	</control>
+	
+</controls>
+</window>
