@@ -358,7 +358,7 @@
     		<width>185</width>
     		<font>fontB14</font>
     		<textcolor>ffffff</textcolor>
-            <label>#st_userrating</label>
+            <label>#st_rating</label>
             <visible>control.isvisible(24)</visible>
     		<animation effect="fade" time="250">Visible</animation>
     		<animation effect="fade" time="0">WindowClose</animation>

@@ -8,8 +8,8 @@ home layouts and optional BasicHome menus.
 
 | Item | Value |
 |---|---|
-| Version | **1.5.3** (port of Avalon 1.5.2.0, 01.01.2015) |
-| Package | `dist/Avalon-1.5.3.0-MP139.mpe1` - 2050 files, 157 MB |
+| Version | **1.5.3.1** (port of Avalon 1.5.2.0, 01.01.2015) |
+| Package | `dist/Avalon-1.5.3.1-MP139.mpe1` - 2050 files, 157 MB |
 | Resolution | 1920x1080 (`references.xml`, skin engine 1.4.0.0) - no scaling needed |
 | Verified in | MediaPortal 1.39 x64 and x86 (`Main: Skin is Avalon using theme Skin default`) |
 

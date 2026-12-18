@@ -107,7 +107,7 @@
 				<height>64</height>
 				<textXOff>58</textXOff>
 				<textYOff>14</textYOff>	
-				<label>417</label>
+				<label>#(L(97))#ShowTimes.View</label>
 				<onup>66605</onup>
 				<onright>50</onright>
 				<ondown>3</ondown>

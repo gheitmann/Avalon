@@ -15,7 +15,7 @@ ORIGINAL = os.path.join(ROOT, "_incoming", "Avalon_Skin.zip")
 OUT = os.path.join(ROOT, "packaging", "template.xml")
 NS = uuid.UUID("5d2e8f61-9b47-4c3a-a1d5-6e8f0b2c4a73")
 SKIN_DEST = r"%Skin%\Avalon"
-VERSION = (1, 5, 3, 0)
+VERSION = (1, 5, 3, 1)
 
 
 def relpath(path: str) -> str:
@@ -91,6 +91,9 @@ def main() -> None:
         "optional BasicHome layouts. Unofficial MediaPortal 1.39 port (x86 and x64), "
         "original by Team Maya.")
     ET.SubElement(general, "VersionDescription").text = (
+        "1.5.3.1: ShowTimes skin fixes (hidden menu button label as current facade "
+        "layout name, star rating value from #st_rating). The plugin side is "
+        "ShowTimes 1.5.11. "
         "1.5.3: MediaPortal 1.39 port of Avalon 1.5.2.0 (01.01.2015). The 32 font names the "
         "skin referenced but never defined (font10, font14, TitanLight*, Segoe Light*, "
         "mediastream*, ...) are now part of fonts.xml as aliases of the Avalon font families. "

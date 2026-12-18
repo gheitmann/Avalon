@@ -1,5 +1,8 @@
 # Avalon 1.5.2.0 — Port-Worksheet (MediaPortal 1.39)
 
+1.5.3.1: ShowTimes skin files updated (hidden menu button label, rating value
+label); plugin side is ShowTimes 1.5.11.
+
 Stand: Intake, Audit und erste Reparaturen erledigt. Noch kein Paket, kein Client-Test.
 
 ## Quelle
