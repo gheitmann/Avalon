@@ -12,6 +12,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SKIN = os.path.join(ROOT, "tree", "Avalon")
 OTHER = os.path.join(ROOT, "tree", "_other")
 ORIGINAL = os.path.join(ROOT, "_incoming", "Avalon_Skin.zip")
+SECTIONS_TEMPLATE = r"C:\OpenCode\mp-tools\templates\sections.xml"
 OUT = os.path.join(ROOT, "packaging", "template.xml")
 NS = uuid.UUID("5d2e8f61-9b47-4c3a-a1d5-6e8f0b2c4a73")
 SKIN_DEST = r"%Skin%\Avalon"
@@ -41,15 +42,22 @@ def dependency(items: ET.Element, kind: str, minimum, maximum, warn_only: bool, 
 
 
 def original_sections() -> ET.Element:
-    with zipfile.ZipFile(ORIGINAL) as archive:
-        root = ET.fromstring(archive.read("MediaPortalExtension.xml"))
-    secs = copy.deepcopy(root.find("Sections"))
-    for param in secs.iter("SectionParam"):
-        if param.findtext("ValueType") == "File":
-            v = param.find("Value")
-            if v is not None:
-                v.text = ""
-    return secs
+    # The upstream package ships a Tree View Selector section whose IncludedGroups
+    # name plugin groups that do not exist in this package (the bundled plugins were
+    # dropped); MpeCore's TreeViewSelector.SetValues() throws a NullReferenceException
+    # on the missing groups, so the installer crashes before InstallFiles runs.
+    # Use the proven Welcome / Install Section / Setup Complete template instead.
+    with open(SECTIONS_TEMPLATE, encoding="utf-8-sig") as fh:
+        secs = ET.fromstring(fh.read())
+    for item in secs.iter("SectionItem"):
+        item.set("ConditionGroup", "")
+    for action in secs.iter("ActionItem"):
+        if action.get("ActionType") == "InstallFiles":
+            action.set("ConditionGroup", "")
+    for inc in secs.iter("IncludedGroups"):
+        for child in list(inc):
+            inc.remove(child)
+    return copy.deepcopy(secs)
 
 
 def main() -> None:
