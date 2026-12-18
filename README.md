@@ -8,8 +8,8 @@ home layouts and optional BasicHome menus.
 
 | Item | Value |
 |---|---|
-| Version | **1.5.3.1** (port of Avalon 1.5.2.0, 01.01.2015) |
-| Package | `dist/Avalon-1.5.3.1-MP139.mpe1` - 2050 files, 157 MB |
+| Version | **1.5.3.2** (port of Avalon 1.5.2.0, 01.01.2015) |
+| Package | `dist/Avalon-1.5.3.2-MP139.mpe1` - 2050 files, 157 MB |
 | Resolution | 1920x1080 (`references.xml`, skin engine 1.4.0.0) - no scaling needed |
 | Verified in | MediaPortal 1.39 x64 and x86 (`Main: Skin is Avalon using theme Skin default`) |
 
@@ -45,6 +45,10 @@ home layouts and optional BasicHome menus.
   package). Without that file BasicHome shows the raw `#topitem*` labels.
 - The bundled plugin copies for InfoService, FanartHandler, LatestMediaHandler,
   Moving Pictures, TVSeries, OnlineVideos and WorldWeather are not shipped.
+- **`WebBrowser` plugin:** `WebBrowser.dll` (GUIWindow, window 16002) is installed
+  to `%Plugins%\windows`; in `%Plugins%\process` MediaPortal never loaded it as a
+  window plugin. `Interop.SHDocVw.dll` is built as AnyCPU so the window also works
+  in the x64 client.
 
 ## Included binaries (all AnyCPU)
 
@@ -52,7 +56,7 @@ home layouts and optional BasicHome menus.
 |---|---|
 | `AvalonEditor.dll` | `%Plugins%\process` |
 | `SkinTranslations.dll` | `%Plugins%\process` |
-| `WebBrowser.dll` (+ `Interop.SHDocVw.dll`, `microsoft.mshtml.dll`) | `%Plugins%\process`, `%Base%` |
+| `WebBrowser.dll` (+ `Interop.SHDocVw.dll`, `microsoft.mshtml.dll`) | `%Plugins%\windows`, `%Base%` |
 | `AvalonType.ttf`, `AvalonTypeBold.ttf`, `AvalonTypeLight.ttf` | `%Fonts%` |
 
 ## Verification
@@ -62,6 +66,7 @@ home layouts and optional BasicHome menus.
 | Static audit against 1.39 | 499 XML, 0 parse errors, 0 fonts unknown, 1.519 images, 0 images > 1920 px, 69 unresolved texture names (60 plugin windows, 9 core leftovers documented in `docs/AVALON-WORKSHEET.md`) |
 | Client x64 | `Main: Skin is Avalon using theme Skin default`, Basic Home with menu, 0 `SKIN: Missing`, 0 `[Error]` |
 | Client x86 | same, 0 `SKIN: Missing` |
+| WebBrowser window (x64, x86) | `Window: MPWebBrowser.GUIWebBrowser init`, `Webbrowser: Open webbrowser with link: http://www.google.com`, Avalon toolbar renders and the page loads; 0 errors (x64) / baseline errors only (x86) |
 
 Credits: Avalon by Team Maya (joostzilla, ncoh, dlarge500). Port and fixes by
 gheitmann. MediaPortal is a trademark of its respective owners.

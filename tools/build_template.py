@@ -16,7 +16,7 @@ SECTIONS_TEMPLATE = r"C:\OpenCode\mp-tools\templates\sections.xml"
 OUT = os.path.join(ROOT, "packaging", "template.xml")
 NS = uuid.UUID("5d2e8f61-9b47-4c3a-a1d5-6e8f0b2c4a73")
 SKIN_DEST = r"%Skin%\Avalon"
-VERSION = (1, 5, 3, 1)
+VERSION = (1, 5, 3, 2)
 
 
 def relpath(path: str) -> str:
@@ -87,7 +87,7 @@ def main() -> None:
     root.append(original_sections())
 
     general = ET.SubElement(root, "GeneralInfo")
-    ET.SubElement(general, "Name").text = "Avalon 1.5.3 (MP 1.39)"
+    ET.SubElement(general, "Name").text = "Avalon 1.5.3.2 (MP 1.39)"
     ET.SubElement(general, "Id").text = str(NS)
     ET.SubElement(general, "Author").text = "Team Maya (joostzilla, ncoh, dlarge500); 1.39 port by gheitmann"
     ET.SubElement(general, "HomePage").text = "https://github.com/gheitmann/Avalon"
@@ -99,6 +99,9 @@ def main() -> None:
         "optional BasicHome layouts. Unofficial MediaPortal 1.39 port (x86 and x64), "
         "original by Team Maya.")
     ET.SubElement(general, "VersionDescription").text = (
+        "1.5.3.2: Interop.SHDocVw.dll is built as AnyCPU and WebBrowser.dll is installed to "
+        "Plugins\\windows, so the bundled WebBrowser plugin loads in the MediaPortal 1.39 x64 "
+        "and x86 client. "
         "1.5.3.1: ShowTimes skin fixes (hidden menu button label as current facade "
         "layout name, star rating value from #st_rating). The plugin side is "
         "ShowTimes 1.5.11. "
