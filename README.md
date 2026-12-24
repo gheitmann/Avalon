@@ -8,8 +8,8 @@ home layouts and optional BasicHome menus.
 
 | Item | Value |
 |---|---|
-| Version | **1.5.3.2** (port of Avalon 1.5.2.0, 01.01.2015) |
-| Package | `dist/Avalon-1.5.3.2-MP139.mpe1` - 2050 files, 157 MB |
+| Version | **1.5.3.3** (port of Avalon 1.5.2.0, 01.01.2015) |
+| Package | `dist/Avalon-1.5.3.3-MP139.mpe1` - 2430 files, 157 MB |
 | Resolution | 1920x1080 (`references.xml`, skin engine 1.4.0.0) - no scaling needed |
 | Verified in | MediaPortal 1.39 x64 and x86 (`Main: Skin is Avalon using theme Skin default`) |
 
@@ -45,6 +45,17 @@ home layouts and optional BasicHome menus.
   package). Without that file BasicHome shows the raw `#topitem*` labels.
 - The bundled plugin copies for InfoService, FanartHandler, LatestMediaHandler,
   Moving Pictures, TVSeries, OnlineVideos and WorldWeather are not shipped.
+- **Plugin layouts owned by the skin (1.5.3.3):** 379 plugin layout/media files that
+  plugin packages used to install into the Avalon folder are now shipped by the skin
+  (VeraControl, MyPipes, Frustration, ClickfinderProgramGuide, MyFilms, MySports, Trakt,
+  MyHexxagon, MyVideoImporter, MP-TVSeries, MovingPictures and 39 more plugins, including
+  the WorldPlaces layouts). Six existing layouts (`ClickfinderProgramGuide.xml`,
+  `movingpictures.xml`, `TVSeries.xml`, `mvCentral.xml`, `Trakt.RecentAdded.Episodes.xml`,
+  `Trakt.RecentAdded.Movies.xml`) adopted the plugins' invisible compatibility stub
+  controls; existing skin designs were kept. Five older layouts still do not define every
+  control id the current plugin builds look up (`BingImage.xml`, `myextensions2.xml`,
+  `MyFilms.xml`, `myprograms.xml`, `ShowTimesGUI.xml`), so those plugin packages keep
+  shipping their own layouts until the Avalon layouts are updated.
 - **`WebBrowser` plugin:** `WebBrowser.dll` (GUIWindow, window 16002) is installed
   to `%Plugins%\windows`; in `%Plugins%\process` MediaPortal never loaded it as a
   window plugin. `Interop.SHDocVw.dll` is built as AnyCPU so the window also works
@@ -67,6 +78,7 @@ home layouts and optional BasicHome menus.
 | Client x64 | `Main: Skin is Avalon using theme Skin default`, Basic Home with menu, 0 `SKIN: Missing`, 0 `[Error]` |
 | Client x86 | same, 0 `SKIN: Missing` |
 | WebBrowser window (x64, x86) | `Window: MPWebBrowser.GUIWebBrowser init`, `Webbrowser: Open webbrowser with link: http://www.google.com`, Avalon toolbar renders and the page loads; 0 errors (x64) / baseline errors only (x86) |
+| Standalone package sweep (x64, x86) | Skin package installed alone: 56/56 plugin windows open, 0 skin errors; 5 plugins log missing control ids from Avalon's own older layouts |
 
 Credits: Avalon by Team Maya (joostzilla, ncoh, dlarge500). Port and fixes by
 gheitmann. MediaPortal is a trademark of its respective owners.
