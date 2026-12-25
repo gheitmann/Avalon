@@ -16,7 +16,7 @@ SECTIONS_TEMPLATE = r"C:\OpenCode\mp-tools\templates\sections.xml"
 OUT = os.path.join(ROOT, "packaging", "template.xml")
 NS = uuid.UUID("5d2e8f61-9b47-4c3a-a1d5-6e8f0b2c4a73")
 SKIN_DEST = r"%Skin%\Avalon"
-VERSION = (1, 5, 3, 4)
+VERSION = (1, 5, 3, 5)
 
 
 def relpath(path: str) -> str:
@@ -78,7 +78,7 @@ def main() -> None:
     ET.SubElement(root, "Version").text = "2.0"
 
     deps = ET.SubElement(ET.SubElement(root, "Dependencies"), "Items")
-    message = ("Avalon 1.5.3.4 targets MediaPortal 1.39. Other MP1 releases are unverified; "
+    message = ("Avalon 1.5.3.5 targets MediaPortal 1.39. Other MP1 releases are unverified; "
                "continue only if the skin engine is available.")
     dependency(deps, "MediaPortal", (1, 4, 0, 0), (1, 999, 999, 999), True, message)
     dependency(deps, "Installer", (1, 4, 0, 0), (1, 999, 999, 999), True, message)
@@ -87,7 +87,7 @@ def main() -> None:
     root.append(original_sections())
 
     general = ET.SubElement(root, "GeneralInfo")
-    ET.SubElement(general, "Name").text = "Avalon 1.5.3.4 (MP 1.39)"
+    ET.SubElement(general, "Name").text = "Avalon 1.5.3.5 (MP 1.39)"
     ET.SubElement(general, "Id").text = str(NS)
     ET.SubElement(general, "Author").text = "Team Maya (joostzilla, ncoh, dlarge500); 1.39 port by gheitmann"
     ET.SubElement(general, "HomePage").text = "https://github.com/gheitmann/Avalon"
@@ -99,7 +99,7 @@ def main() -> None:
         "optional BasicHome layouts. Unofficial MediaPortal 1.39 port (x86 and x64), "
         "original by Team Maya.")
     ET.SubElement(general, "VersionDescription").text = (
-        "1.5.3.4: myprograms.xml adapted to the 1.39 MyPrograms layout contract: the layout and views menu buttons are menubuttons (controls 2 and 5), refresh is control 4 and the window carries the invisible sort button stub (control 3). "
+        "1.5.3.5: myextensions2.xml and myextensions2info.xml carry the invisible MPEIPlugin compatibility stub controls (10 Show Only Stable, 11 Show Only Compatible, 9 Screenshots). 1.5.3.4: myprograms.xml adapted to the 1.39 MyPrograms layout contract: the layout and views menu buttons are menubuttons (controls 2 and 5), refresh is control 4 and the window carries the invisible sort button stub (control 3). "
         "1.5.3.3: Ingested the 379 missing plugin layout/media payloads from the plugin MPEIs "
         "so the skin owns the plugin layouts (6 existing layouts adopted the plugins' invisible "
         "compatibility stub controls). Plugin packages can now drop their %Skin%\\Avalon entries. "

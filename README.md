@@ -8,11 +8,12 @@ home layouts and optional BasicHome menus.
 
 | Item | Value |
 |---|---|
-| Version | **1.5.3.4** (port of Avalon 1.5.2.0, 01.01.2015) |
-| Package | `dist/Avalon-1.5.3.4-MP139.mpe1` - 2430 files, 157 MB |
+| Version | **1.5.3.5** (port of Avalon 1.5.2.0, 01.01.2015) |
+| Package | `dist/Avalon-1.5.3.5-MP139.mpe1` - 2430 files, 157 MB |
 | Resolution | 1920x1080 (`references.xml`, skin engine 1.4.0.0) - no scaling needed |
 | Verified in | MediaPortal 1.39 x64 and x86 (`Main: Skin is Avalon using theme Skin default`) |
 
+- 1.5.3.5: MPEIPlugin compatibility stub controls added to the Extensions layouts where the skin's older layout lacked the bound control ids (myextensions2.xml 9/10/11, myextensions2settings.xml 3, myextensions2info.xml 9); P4 sweep after standalone install into both portable clients: MPEIPlugin window 801 opens on all 21 complete skins x64 and x86 with 0 missing controls, 0 skin errors.
 ## 1.5.3.4 — MyPrograms layout
 
 `myprograms.xml` adapted to the 1.39 MyPrograms layout contract: View-As is a menubutton (control 2), Switch View moves to the views menubutton (control 5), Refresh becomes control 4, and the window carries the invisible sort button stub (control 3). MyPrograms no longer logs missing control ids or button type conversion errors for Avalon. P4 sweep after standalone install into both portable clients: MyPrograms window 3 opens on x64 and x86, 0 missing controls, 0 log errors, 0 skin errors.
