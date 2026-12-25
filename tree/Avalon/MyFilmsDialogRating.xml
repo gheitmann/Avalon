@@ -25,7 +25,7 @@
         <control>
             <id>2</id>
             <description>dialog Heading</description>
-            <type>label</type>
+            <type>fadelabel</type>
             <posX>470</posX>
             <posY>261</posY>
             <font>Segoe Light18</font>
@@ -127,5 +127,15 @@
         </control>
 	</control>	
 	
+  <control>
+    <description>compatibility stub: LblRating</description>
+    <type>label</type>
+    <id>5</id>
+    <posX>-10</posX>
+    <posY>-10</posY>
+    <width>1</width>
+    <height>1</height>
+    <visible>no</visible>
+  </control>
 	</controls>
 </window>
