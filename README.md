@@ -123,3 +123,9 @@ Package 1.5.4.0 rebuilt with the replaced layout member(s); bytes otherwise iden
 Round-2 plugin layout fixes for MediaPortal 1.39: `HTPCInfoSummary.xml`, `SleepControl.xml`, `mvCentral.xml`. Control types in the plugin-owned [SkinControl] layouts match the classes the plugins cast to, missing textures are shipped by the skin, SleepControl (window 3360) and HTPCInfoSummary carry the controls the plugins bind.
 
 Package 1.5.5.0 rebuilt with the replaced/added payload members; bytes otherwise identical to the previous package. Retested in both portable clients after the round-2 fixes; see mp-tools/final-verification for the per-case evidence.
+
+## DialogText layout (1.5.6.0)
+
+`DialogText.xml` now carries the controls the MediaPortal built-in GUIDialogText binds (id 2 close button, id 3 textbox, id 4 heading label). The skin had a heading label with id 1 and no close button, so GUIDialogText.SetHeading failed with a NullReferenceException and VeraControl's connection error dialog could not be shown.
+
+Package 1.5.6.0 rebuilt with the replaced layout member; bytes otherwise identical to the previous package.

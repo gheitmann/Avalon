@@ -21,7 +21,7 @@
 	<control>
 		<description>Heading text label</description>
 		<type>label</type>
-		<id>1</id>
+		<id>4</id>
 		<posX>678</posX>
 		<posY>598</posY>
 		<width>560</width>
@@ -52,6 +52,26 @@
 		<spinHeight>27</spinHeight>
 		<animation effect="fade" time="250">WindowOpen</animation>
 		<animation effect="fade" time="250">WindowClose</animation>
+	</control>
+
+
+	<control>
+		<description>Close button</description>
+		<type>button</type>
+		<id>2</id>
+		<posX>1255</posX>
+		<posY>512</posY>
+		<width>64</width>
+		<height>44</height>
+		<textureFocus>dialog_yesno_black_button_focus.png</textureFocus>
+		<textureNoFocus>-</textureNoFocus>
+		<label>-</label>
+		<onleft>3</onleft>
+		<onright>3</onright>
+		<onup>3</onup>
+		<ondown>3</ondown>
+		<animation effect="fade" time="250">WindowOpen</animation>
+		<animation effect="fade" time="0">WindowClose</animation>
 	</control>
 
 </controls>
