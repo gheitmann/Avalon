@@ -129,3 +129,13 @@ Package 1.5.5.0 rebuilt with the replaced/added payload members; bytes otherwise
 `DialogText.xml` now carries the controls the MediaPortal built-in GUIDialogText binds (id 2 close button, id 3 textbox, id 4 heading label). The skin had a heading label with id 1 and no close button, so GUIDialogText.SetHeading failed with a NullReferenceException and VeraControl's connection error dialog could not be shown.
 
 Package 1.5.6.0 rebuilt with the replaced layout member; bytes otherwise identical to the previous package.
+
+<!-- final-verification-screenshots -->
+## Screenshots
+
+Curated fullscreen screenshots from the MediaPortal 1.39 end-to-end verification (Avalon, x64, 1920x1080):
+
+| Skin | View | Screenshot |
+| --- | --- | --- |
+| Avalon | WorldWeather main window | ![Avalon - Avalon - WorldWeather main window](docs/screenshots/x64-Avalon-main-01.png) |
+| Avalon | WorldWeather interaction state | ![Avalon - Avalon - WorldWeather interaction state](docs/screenshots/x64-Avalon-interact-02.png) |
