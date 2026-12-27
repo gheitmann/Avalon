@@ -145,3 +145,11 @@ Curated fullscreen screenshots from the MediaPortal 1.39 end-to-end verification
 `MailTip.xml`: the five footer buttons (control ids 2, 3, 4, 5, 9) are wider so "Loeschen/Papierkorb", "Alle loeschen", "Anhaenge speichern" and "Synchronisieren" are no longer clipped.
 
 Package 1.5.7.0 rebuilt with the replaced layout member; bytes otherwise identical to the previous package.
+
+## MediaPortal 1.39 REVIEW baseline fixes (1.5.7.1)
+
+MediaPortal 1.39 skin layout fix.
+
+* Add `SkinInfo.xml` (window 7982, MediaPortal.Plugins.mySkinInfo.GUISkinInfo) with the contract controls 0, 1, 2 and 3 (skin info page with Back control). The skin previously had no layout for window 7982, so the plugin window fell back to the missing-skin-file screen.
+* Package 1.5.7.1 rebuilt with the added payload member; all other bytes unchanged.
+* Retested in both portable MediaPortal 1.39 clients (x64/x86); the SkinInfo window opens with the skin info page and Escape returns to Basic Home.
