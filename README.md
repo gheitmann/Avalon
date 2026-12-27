@@ -139,3 +139,9 @@ Curated fullscreen screenshots from the MediaPortal 1.39 end-to-end verification
 | --- | --- | --- |
 | Avalon | WorldWeather main window | ![Avalon - Avalon - WorldWeather main window](docs/screenshots/x64-Avalon-main-01.png) |
 | Avalon | WorldWeather interaction state | ![Avalon - Avalon - WorldWeather interaction state](docs/screenshots/x64-Avalon-interact-02.png) |
+
+## MailTip footer buttons (1.5.7.0)
+
+`MailTip.xml`: the five footer buttons (control ids 2, 3, 4, 5, 9) are wider so "Loeschen/Papierkorb", "Alle loeschen", "Anhaenge speichern" and "Synchronisieren" are no longer clipped.
+
+Package 1.5.7.0 rebuilt with the replaced layout member; bytes otherwise identical to the previous package.
