@@ -1084,7 +1084,7 @@
 				<control>
 					<description>Empty button</description>
 					<type>button</type>
-					<id>0</id>
+					<id>50</id>
 					<textureFocus>-</textureFocus>
 					<textureNoFocus>-</textureNoFocus>
 					<width>497</width>
