@@ -260,7 +260,7 @@
       <posX>930</posX>
       <posY>520</posY>
       <label>Loading image...</label>
-      <font>font13</font>
+      <font>font12</font>
       <textcolor>90000000</textcolor>
       <visible>no</visible>
     </control>

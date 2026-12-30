@@ -86,7 +86,7 @@
             <posY>15</posY>
             <width>1350</width>
             <align>left</align>
-            <font>font13</font>
+            <font>font12</font>
 			<textcolor>ffFFFFFF</textcolor>
             <visible>true</visible>
 			<animation effect="fade" time="250">WindowClose</animation>

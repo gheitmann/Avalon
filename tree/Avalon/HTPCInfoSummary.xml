@@ -21,7 +21,7 @@
 		<control>
 			<description>Processor Progressbar Label</description>
 			<type>fadelabel</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>700</posX>
 			<posY>153</posY>
 			<width>115</width>
@@ -36,7 +36,7 @@
 		<control>
 			<description>Processor Usage Label</description>
 			<type>label</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>700</posX>
 			<posY>185</posY>
 			<width>120</width>
@@ -50,7 +50,7 @@
 		<control>
 			<description>Processor Usage</description>
 			<type>label</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>930</posX>
 			<posY>185</posY>
 			<label>#HTPCInfo.ProcessorUsage% - #HTPCInfo.SensorTemperature1</label>
@@ -64,7 +64,7 @@
 		<control>
 			<description>GPU Usage</description>
 			<type>label</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>700</posX>
 			<posY>215</posY>
 			<width>120</width>
@@ -78,7 +78,7 @@
 		<control>
 			<description>GPU Usage</description>
 			<type>label</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>930</posX>
 			<posY>215</posY>
 			<label>#HTPCInfo.GPUSensorUsage1% - #HTPCInfo.GPUSensorTemperature1</label>
@@ -92,7 +92,7 @@
 		<control>
 			<description>Uptime Label</description>
 			<type>label</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>700</posX>
 			<posY>245</posY>
 			<label>#HTPCInfo.TranslationUpTime</label>
@@ -105,7 +105,7 @@
 		<control>
 			<description>Processor Core Count</description>
 			<type>label</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>930</posX>
 			<posY>245</posY>
 			<width>250</width>
@@ -119,7 +119,7 @@
 		<control>
 			<description>Bootime Label</description>
 			<type>label</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>700</posX>
 			<posY>275</posY>
 			<label>#HTPCInfo.TranslationBootTime</label>
@@ -132,7 +132,7 @@
 		<control>
 			<description>Boottime value</description>
 			<type>label</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>930</posX>
 			<posY>275</posY>
 			<width>250</width>
@@ -147,7 +147,7 @@
 		<control>
 			<description>Memory Image</description>
 			<type>image</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>605</posX>
 			<posY>310</posY>
 			<width>64</width>
@@ -161,7 +161,7 @@
 		<control>
 			<description>Memory Progressbar Label</description>
 			<type>fadelabel</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>700</posX>
 			<posY>305</posY>
 			<label>#HTPCInfo.TranslationMemory</label>
@@ -175,7 +175,7 @@
 		<control>
 			<description>Memory Usage Label</description>
 			<type>label</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>700</posX>
 			<posY>335</posY>
 			<label>#HTPCInfo.TranslationMemoryUsage</label>
@@ -188,7 +188,7 @@
 		<control>
 			<description>Memory Usage</description>
 			<type>label</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>930</posX>
 			<posY>335</posY>
 			<label>#HTPCInfo.MemoryPercentUsed% (#HTPCInfo.MemoryAvailable #HTPCInfo.TranslationFree)</label>
@@ -202,7 +202,7 @@
 		<control>
 			<description>Pagefile Usage Label</description>
 			<type>label</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>700</posX>
 			<posY>365</posY>
 			<label>#HTPCInfo.TranslationMemoryPagefileUsage</label>
@@ -215,7 +215,7 @@
 		<control>
 			<description>Pagefile Usage</description>
 			<type>label</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>930</posX>
 			<posY>365</posY>
 			<width>250</width>
@@ -230,7 +230,7 @@
 		<control>
 			<description>Alert Image</description>
 			<type>image</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>605</posX>
 			<posY>405</posY>
 			<width>64</width>
@@ -244,7 +244,7 @@
 		<control>
 			<description>Alert Status label</description>
 			<type>label</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>700</posX>
 			<posY>395</posY>
 			<font>fontB11</font>			
@@ -256,7 +256,7 @@
 		<control>
 			<description>Alert systemsensor</description>
 			<type>label</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>700</posX>
 			<posY>425</posY>
 			<textcolor>85CFFE</textcolor>
@@ -269,7 +269,7 @@
 		<control>
 			<description>Alert systemsensor value</description>
 			<type>label</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>930</posX>
 			<posY>425</posY>
 			<texture>#HTPCInfo.AlertSystemSensorStatus</texture>
@@ -281,7 +281,7 @@
 		<control>
 			<description>Alert gpusensor</description>
 			<type>label</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>700</posX>
 			<posY>455</posY>
 			<texture>#HTPCInfo.TranslationSensor#HTPCInfo.GPU #HTPCInfo.AlertGraphicCardSensorStatus</texture>
@@ -294,7 +294,7 @@
 		<control>
 			<description>Alert gpusensor value</description>
 			<type>label</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>930</posX>
 			<posY>455</posY>
 			<texture>#HTPCInfo.AlertGraphicCardSensorStatus</texture>
@@ -306,7 +306,7 @@
 		<control>
 			<description>Alert systemsensor drive</description>
 			<type>label</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>700</posX>
 			<posY>485</posY>
 			<textcolor>85CFFE</textcolor>
@@ -319,7 +319,7 @@
 		<control>
 			<description>Alert systemsensor drive value</description>
 			<type>label</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>930</posX>
 			<posY>485</posY>
 			<texture>#HTPCInfo.AlertDiskCapacityStatus</texture>
@@ -333,7 +333,7 @@
 		<control>
 			<description>Energy Consumption Image</description>
 			<type>image</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>605</posX>
 			<posY>525</posY>
 			<width>64</width>
@@ -347,7 +347,7 @@
 		<control>
 			<description>Energy Consumption Label</description>
 			<type>label</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>700</posX>
 			<posY>515</posY>
 			<label>#HTPCInfo.TranslationEnergyConsumption</label>
@@ -359,7 +359,7 @@
 		<control>
 			<description>Energy Consumption Value</description>
 			<type>label</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>930</posX>
 			<posY>535</posY>
 			<label>#HTPCInfo.EnergyConsumptionPower - #HTPCInfo.EnergyConsumptionCost - #HTPCInfo.TranslationUpTime #HTPCInfo.EnergyConsumptionMinute</label>
@@ -372,7 +372,7 @@
 		<control>
 			<description>SMART Image</description>
 			<type>image</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>605</posX>
 			<posY>585</posY>
 			<width>64</width>
@@ -386,7 +386,7 @@
 		<control>
 			<description>SMART Label</description>
 			<type>label</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>700</posX>
 			<posY>575</posY>
 			<label>#HTPCInfo.TranslationSMART</label>
@@ -398,7 +398,7 @@
 		<control>
 			<description>smart disk 1 label</description>
 			<type>label</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>700</posX>
 			<posY>605</posY>
 			<label>#HTPCInfo.Drive1SMARTDiskName</label>
@@ -412,7 +412,7 @@
 		<control>
 			<description>smart disk 1 value</description>
 			<type>label</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>930</posX>
 			<posY>605</posY>
 			<label>#HTPCInfo.Drive1SMARTHealthStatus (#HTPCInfo.Drive1SMARTHealthPercent)</label>
@@ -424,7 +424,7 @@
 		<control>
 			<description>smart disk 2 label</description>
 			<type>label</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>700</posX>
 			<posY>635</posY>
 			<label>#HTPCInfo.Drive2SMARTDiskName</label>
@@ -438,7 +438,7 @@
 		<control>
 			<description>smart disk 2 value</description>
 			<type>label</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>930</posX>
 			<posY>635</posY>
 			<label>#HTPCInfo.Drive2SMARTHealthStatus (#HTPCInfo.Drive2SMARTHealthPercent)</label>
@@ -450,7 +450,7 @@
 		<control>
 			<description>smart disk 3 label</description>
 			<type>label</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>700</posX>
 			<posY>665</posY>
 			<label>#HTPCInfo.Drive3SMARTDiskName</label>
@@ -464,7 +464,7 @@
 		<control>
 			<description>smart disk 3 value</description>
 			<type>label</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>930</posX>
 			<posY>665</posY>
 			<label>#HTPCInfo.Drive3SMARTHealthStatus (#HTPCInfo.Drive3SMARTHealthPercent)</label>
@@ -476,7 +476,7 @@
 		<control>
 			<description>smart disk 4 label</description>
 			<type>label</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>700</posX>
 			<posY>695</posY>
 			<label>#HTPCInfo.Drive4SMARTDiskName</label>
@@ -490,7 +490,7 @@
 		<control>
 			<description>smart disk 4 value</description>
 			<type>label</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>930</posX>
 			<posY>695</posY>
 			<label>#HTPCInfo.Drive4SMARTHealthStatus (#HTPCInfo.Drive4SMARTHealthPercent)</label>

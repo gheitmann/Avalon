@@ -22,7 +22,7 @@
 			<animation effect="fade" time="250">WindowOpen</animation>
 			<animation effect="fade" time="250">WindowClose</animation>
 			<type>label</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>185</posX>
 			<posY>38</posY>
 			<width>1000</width>
@@ -64,7 +64,7 @@
 		<control>
 			<description>Count Number of Files from Total Label (Level: Album)</description>
 			<type>label</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>1185</posX>
 			<posY>875</posY>
 			<align>left</align>
@@ -79,7 +79,7 @@
 		<control>
 			<description>Count Number of Files from Total Label (Level: Video)</description>
 			<type>label</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>1185</posX>
 			<posY>875</posY>
 			<align>left</align>
@@ -94,7 +94,7 @@
 		<control>
 			<description>Count Number of Files from Total Label (Level: Genres)</description>
 			<type>label</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>1185</posX>
 			<posY>875</posY>
 			<align>left</align>
@@ -358,7 +358,7 @@
 
 		<control>
 			<description>Duration of Select Track (Video Track)</description>
-			<id>1</id>
+			<id>0</id>
 			<type>label</type>
 			<posX>1000</posX>
 			<posY>290</posY>	
@@ -451,7 +451,7 @@
 		<control>
 			<description>Count Number of Files from Total Label (Level: Album)</description>
 			<type>label</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>400</posX>
 			<posY>1030</posY>
 			<width>400</width>
@@ -466,7 +466,7 @@
 		<control>
 			<description>Count Number of Files from Total Label (Level: Videos)</description>
 			<type>label</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>400</posX>
 			<posY>1030</posY>
 			<width>400</width>
@@ -481,7 +481,7 @@
 		<control>
 			<description>Duration of Select Track (Level: Video)</description>
 			<type>label</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>1120</posX>
 			<posY>1030</posY>
 			<width>400</width>
@@ -496,7 +496,7 @@
 		<control>
 			<description>Count Number of Files from Total Label (Level: Genres)</description>
 			<type>label</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>400</posX>
 			<posY>1030</posY>
 			<width>400</width>
@@ -578,7 +578,7 @@
 			<!-- Artist, Album, Track Screen - Listview Level 1,2,3 -->
 			<control>
 				<description>Artist/Album/Track (Artist/Album/Track View - Submenu)</description>
-				<id>1</id>
+				<id>0</id>
 				<type>label</type>
 				<posX>800</posX>
 				<posY>150</posY>
@@ -803,7 +803,7 @@
 
 			<control>
 				<description>Duration of Select Track (Video Track - Submenu)</description>
-				<id>1</id>
+				<id>0</id>
 				<type>label</type>
 				<posX>720</posX>
 				<posY>220</posY>	
@@ -906,7 +906,7 @@
 		<!--                              HIDDEN MENU                             -->
 
 		<control>
-			<id>1</id>
+			<id>0</id>
 			<type>image</type>
 			<posX>0</posX>
 			<posY>440</posY>
@@ -919,7 +919,7 @@
 		</control>
 
 		<control>
-			<id>1</id>
+			<id>0</id>
 			<type>image</type>
 			<posX>858</posX>
 			<posY>0</posY>
@@ -972,7 +972,7 @@
 				<posX>128</posX>
 				<width>376</width>
 				<height>1</height>
-				<texture>hiddenmenu_separator_black.png</texture>
+				texturehiddenmenu_separator_black.pnghiddenmenu_separator_black.png
 				<visible>!Control.HasFocus(50)</visible>
 				<animation effect="fade" start="100" end="0" time="0">WindowClose</animation>		
 				<animation effect="slide" start="-250,0" end="0,0" time="250" acceleration="-1.4" reversible="false">visible</animation>
@@ -985,7 +985,7 @@
 				<posX>128</posX>
 				<width>376</width>
 				<height>1</height>
-				<texture>hiddenmenu_separator_black.png</texture>
+				texturehiddenmenu_separator_black.pnghiddenmenu_separator_black.png
 				<visible>!Control.HasFocus(50)</visible>
 				<animation effect="fade" start="100" end="0" time="0">WindowClose</animation>		
 				<animation effect="slide" start="-250,0" end="0,0" time="250" acceleration="-1.4" reversible="false">visible</animation>
@@ -995,7 +995,7 @@
 			<control>
 				<description>Menu label</description>
 				<type>label</type>
-				<id>1</id>
+				<id>0</id>
 				<posX>128</posX>
 				<posY>90</posY>	
 				<label>924</label>
@@ -1007,7 +1007,7 @@
 			<control>
 				<description>Playlist label</description>
 				<type>label</type>
-				<id>1</id>
+				<id>0</id>
 				<posX>128</posX>
 				<posY>370</posY>
 				<label>136</label>

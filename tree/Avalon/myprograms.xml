@@ -15,7 +15,7 @@
 		<posY>0</posY>
 		<width>1280</width>
 		<height>720</height>
-		<texture>programs_bg.png</texture>
+		
 	</control>
 
 	<control>
@@ -27,7 +27,7 @@
 		<posY>0</posY>
 		<width>1280</width>
 		<height>720</height>
-		<texture>streamed_overlay.png</texture>
+		texturestreamed_overlay.pngstreamed_overlay.png
 	</control>
 
 	<import>common.window.xml</import>
@@ -38,7 +38,7 @@
 		<posY>272</posY>
 		<width>231</width>
 		<height>231</height>
-		<texture>album_preview_thumb_background.png</texture>
+		texturestreamed_album_preview_thumb_background.pngalbum_preview_thumb_background.png
 		<visible>facadeview.list</visible>
 	</control>
 
@@ -57,12 +57,12 @@
 
 	<control>
 		<type>image</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>690</posX>
 		<posY>60</posY>
 		<width>580</width>
 		<height>70</height>
-		<texture>dialogprogressbg.png</texture>
+		texturedialogprogressbg.pngdialogprogressbg.png
 		<align>right</align>
 		<visible>Control.HasFocus(50)</visible>
 		<animation effect="slide" time="500" tween="quadratic" easing="out" reversible="false" start="697,0" end="0,0">visible</animation>
@@ -72,7 +72,7 @@
 	<control>
 		<description>Selected item Label</description>
 		<type>fadelabel</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>730</posX>
 		<posY>80</posY>
 		<align>left</align>
@@ -99,13 +99,13 @@
 		<height>568</height>
 		<dimColor>00ffffff</dimColor>
 		<control>
-			<id>1</id>
+			<id>0</id>
 			<type>image</type>
 			<posX>1012</posX>
 			<posY>0</posY>
 			<width>268</width>
 			<height>720</height>
-			<texture>streamed_right_menu.png</texture>
+			
 			<colorDiffuse>fffffffff</colorDiffuse>
 			<visible>!Control.HasFocus(50)</visible>
 			<animation effect="slide" time="500" tween="quadratic" easing="out" reversible="false" start="268,0" end="0,0">visible</animation>
@@ -116,7 +116,7 @@
 			<description>View options txt</description>
 			<type>label</type>
 			<label>499</label>
-			<id>1</id>
+			<id>0</id>
 			<posX>1040</posX>
 			<posY>16</posY>
 			<width>200</width>

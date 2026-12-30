@@ -17,7 +17,7 @@
       <id>201</id>
       <posX>100</posX><posY>40</posY><width>900</width><height>60</height>
       <label>#currentmodule</label>
-      <font>font13</font>
+      <font>font12</font>
       <align>left</align>
       <textcolor>White</textcolor>
     </control>
@@ -27,7 +27,7 @@
       <id>2</id>
       <posX>100</posX><posY>140</posY><width>300</width><height>60</height>
       <label>Scan</label>
-      <font>font13</font>
+      <font>font12</font>
       <onright>50</onright>
     </control>
     <control>
@@ -36,7 +36,7 @@
       <id>3</id>
       <posX>100</posX><posY>210</posY><width>300</width><height>60</height>
       <label>Refresh List</label>
-      <font>font13</font>
+      <font>font12</font>
       <onright>50</onright>
     </control>
     <control>

@@ -43,7 +43,7 @@
 
       <height>790</height>
 
-      <texture>panel_list_music.png</texture>
+      texturepanel_list.pngpanel_list_music.png
 
       <animation effect="fade" time="250">WindowOpen</animation>
 
@@ -65,7 +65,7 @@
 
       <height>56</height>
 
-      <texture>icon_music.png</texture>
+      
 
       <animation effect="fade" time="250">WindowOpen</animation>
 

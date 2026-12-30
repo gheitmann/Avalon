@@ -58,7 +58,7 @@
       <posY>475</posY>
       <width>330</width>
       <height>330</height>
-      <texture>QRActivateUrl.png</texture>
+      textureQRActivateUrl.pngQRActivateUrl.png
 	  <visible>string.equals(#Trakt.Settings.Account.Authorise,true)</visible>
     </control>
 	<control>

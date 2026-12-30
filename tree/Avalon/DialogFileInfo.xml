@@ -16,7 +16,7 @@
       <id>0</id>
       <posX>169</posX>
       <posY>39</posY>
-      <texture>defaultlogo.png</texture>
+      
       <animation effect="fade" time="250">WindowOpen</animation>
       <animation effect="fade" time="250">WindowClose</animation>
     </control>
@@ -40,7 +40,7 @@
       <posX>169</posX>
       <posY>199</posY>
       <label>13000</label>
-      <font>font13</font>
+      <font>font12</font>
       <textcolor>FFB2D4F5</textcolor>
       <animation effect="fade" time="250">WindowOpen</animation>
       <animation effect="fade" time="250">WindowClose</animation>
@@ -52,7 +52,7 @@
       <posX>169</posX>
       <posY>240</posY>
       <label>13001</label>
-      <font>font13</font>
+      <font>font12</font>
       <textcolor>FFB2D4F5</textcolor>
       <animation effect="fade" time="250">WindowOpen</animation>
       <animation effect="fade" time="250">WindowClose</animation>
@@ -64,7 +64,7 @@
       <posX>169</posX>
       <posY>279</posY>
       <label>173</label>
-      <font>font13</font>
+      <font>font12</font>
       <textcolor>FFB2D4F5</textcolor>
       <animation effect="fade" time="250">WindowOpen</animation>
       <animation effect="fade" time="250">WindowClose</animation>
@@ -76,7 +76,7 @@
       <posX>169</posX>
       <posY>319</posY>
       <label>174</label>
-      <font>font13</font>
+      <font>font12</font>
       <textcolor>FFB2D4F5</textcolor>
       <animation effect="fade" time="250">WindowOpen</animation>
       <animation effect="fade" time="250">WindowClose</animation>
@@ -89,7 +89,7 @@
       <posY>199</posY>
       <width>819</width>
       <label>-</label>
-      <font>font13</font>
+      <font>font12</font>
       <textcolor>FFFFFFFF</textcolor>
       <animation effect="fade" time="250">WindowOpen</animation>
       <animation effect="fade" time="250">WindowClose</animation>
@@ -102,7 +102,7 @@
       <posY>240</posY>
       <width>819</width>
       <label>-</label>
-      <font>font13</font>
+      <font>font12</font>
       <textcolor>FFFFFFFF</textcolor>
       <animation effect="fade" time="250">WindowOpen</animation>
       <animation effect="fade" time="250">WindowClose</animation>
@@ -115,7 +115,7 @@
       <posY>279</posY>
       <width>819</width>
       <label>-</label>
-      <font>font13</font>
+      <font>font12</font>
       <textcolor>FFFFFFFF</textcolor>
       <animation effect="fade" time="250">WindowOpen</animation>
       <animation effect="fade" time="250">WindowClose</animation>
@@ -128,7 +128,7 @@
       <posY>319</posY>
       <width>819</width>
       <label>-</label>
-      <font>font13</font>
+      <font>font12</font>
       <textcolor>FFFFFFFF</textcolor>
       <animation effect="fade" time="250">WindowOpen</animation>
       <animation effect="fade" time="250">WindowClose</animation>
@@ -170,7 +170,7 @@
       <posY>379</posY>
       <height>679</height>
       <label>-</label>
-      <font>font13</font>
+      <font>font12</font>
       <textcolor>FFFFFFFF</textcolor>
       <onleft>8</onleft>
       <onright>8</onright>
@@ -187,7 +187,7 @@
       <posY>720</posY>
       <width>259</width>
       <label>184</label>
-      <font>font13</font>
+      <font>font12</font>
       <onup>8</onup>
       <ondown>11</ondown>
       <onleft>4</onleft>
@@ -203,7 +203,7 @@
       <posY>787</posY>
       <width>259</width>
       <label>13006</label>
-      <font>font13</font>
+      <font>font12</font>
       <onup>12</onup>
       <ondown>7</ondown>
       <onleft>4</onleft>
@@ -219,7 +219,7 @@
       <posY>855</posY>
       <width>259</width>
       <label>210</label>
-      <font>font13</font>
+      <font>font12</font>
       <onup>11</onup>
       <ondown>9</ondown>
       <onleft>4</onleft>
@@ -235,7 +235,7 @@
       <posY>924</posY>
       <width>259</width>
       <label>209</label>
-      <font>font13</font>
+      <font>font12</font>
       <onup>7</onup>
       <ondown>8</ondown>
       <onleft>4</onleft>
@@ -251,7 +251,7 @@
       <posY>991</posY>
       <width>259</width>
       <label>13002</label>
-      <font>font13</font>
+      <font>font12</font>
       <onup>9</onup>
       <ondown>12</ondown>
       <onleft>4</onleft>
