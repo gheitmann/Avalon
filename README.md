@@ -1,5 +1,13 @@
 # Avalon for MediaPortal 1.39
 
+## Original project
+
+- Original repository: https://github.com/ncoH/Avalon
+- Original author(s): Team Maya: joostzilla, ncoH, dlarge500
+- Licence: No licence file in the repository; no licence is claimed. All rights remain with the authors.
+- This repository is an unofficial MediaPortal 1.39 port maintained by the
+  Mediaportal-Plugin-Team. All credit for the original work remains with its authors.
+
 Unofficial port of the **Avalon** skin (Team Maya: joostzilla, ncoh, dlarge500)
 to MediaPortal 1.39, x86 and x64. Avalon is a clean 1920x1080 skin with fanart
 home layouts and optional BasicHome menus.
